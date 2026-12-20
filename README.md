@@ -32,7 +32,7 @@ python reproduce.py --setup check
 python reproduce.py --setup full
 ```
 
-`--setup` 只在仓库根目录创建或复用 `.venv`，按 [requirements.txt](requirements.txt) 安装固定版本。已安装依赖时可离线直接运行 `.\.venv\Scripts\python.exe reproduce.py full`。需要手动配置时可先执行 `python -m venv .venv` 和 `.\.venv\Scripts\python.exe -m pip install -r requirements.txt`。Python 校验使用断言，请勿启用 `-O`。
+`--setup` 在仓库根目录创建或复用 `.venv`，按 [requirements.txt](requirements.txt) 安装固定版本，安装时禁用 pip 缓存。已安装依赖时可离线直接运行 `.\.venv\Scripts\python.exe reproduce.py full`。需要手动配置时可先执行 `python -m venv .venv` 和 `.\.venv\Scripts\python.exe -m pip install --no-cache-dir --timeout 60 --only-binary=:all: -r requirements.txt`。Python 校验使用断言，请勿启用 `-O`。
 
 每次运行都会创建新的 `runs/<模式>-<标识>/` 目录，保留仓库中的参考数据。最新复验的主要输出如下。
 

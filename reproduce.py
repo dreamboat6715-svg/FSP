@@ -51,7 +51,8 @@ def prepare_env(mode):
     test = [str(PYTHON), "-B", "-X", "utf8", str(ROOT / "reproduce.py"), "--probe"]
     if subprocess.run(test, cwd=ROOT).returncode:
         launch([str(PYTHON), "-m", "pip", "install", "--disable-pip-version-check",
-                "--only-binary=:all:", "-r", str(REQ)], ROOT)
+                "--only-binary=:all:", "--no-cache-dir", "--timeout", "60", "--retries", "3",
+                "-r", str(REQ)], ROOT)
         launch(test, ROOT)
     launch([str(PYTHON), "-B", "-X", "utf8", str(ROOT / "reproduce.py"), mode], ROOT)
 
