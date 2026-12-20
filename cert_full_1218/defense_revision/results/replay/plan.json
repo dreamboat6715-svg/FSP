@@ -1,0 +1,24 @@
+{
+  "algorithms": 14,
+  "primary": "FSP_Project",
+  "seeds": 1,
+  "start": 1000,
+  "train": 8000000,
+  "high": 600000,
+  "low": 30000,
+  "ref": 150000,
+  "family": 400,
+  "hashes": {
+    "baselines_game.hpp": "81a1a8889393556aeaafc04b32d5016a0591d6086c54e6e4ee609e82a8d5585c",
+    "encoding.hpp": "4c06a32c1d75a639e985450fb5d6ba63ae36af848689f505d2a015b5c2b43049",
+    "evaluator.hpp": "3a93fa4b8b4c4349f4e1e64a27027e419e1d7797ab6141514d4695ab15589327",
+    "fsp_cert.hpp": "8399acff90028380e10b60e769cad5dbb0440a194d49879fdf019f0ede0d1b7f",
+    "heuristics.hpp": "a8b87f305c4d8bd979e3089e821e295f15d71590509a557c7490aec73566a9cb",
+    "orlc.hpp": "7c27e2e7d5dfd9a7fd89277bb1ee1fd50708ea7af7e95b23fd06cb9e8e451cbc",
+    "rng.hpp": "a89a3ca31b6374dd323a3dca56c49eaf2fb62b0d0a3fde5fefc42689b41134dc",
+    "sim.hpp": "d0e01b7e51f7bd03ac86fbeba4d93bc90d058f96aa7adf902394854003ec66a8",
+    "run_tierB.cpp": "fab3fcdca8dbd6d6f2a5c5dc92f9588c428c44fb64fbdc37ec55a9e2a19f3b55",
+    "project.hpp": "5db3cab3759a918579214aba51188bf96f0a0ddda003df810413d75ff9443d9b",
+    "run.py": "f4b586b3a144fed07ebd328f09ded99c8a9873ab52b5b8bf22b43ced94f621ad"
+  }
+}

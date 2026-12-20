@@ -1,0 +1,16 @@
+{
+  "Q2_nontrivial_cert_rate": 1.0,
+  "Q2_mean_Bout_over_Jmax": 0.06112351049700001,
+  "Q3_certified_separation": {
+    "B0_NoInspect": "10/10",
+    "B1_Random": "10/10",
+    "B2_AgeGreedy": "0/10",
+    "B3_VoIRule": "10/10",
+    "B4_NominalBR": "10/10",
+    "B5_MixBR": "0/10",
+    "B6_FSP_Q": "0/10",
+    "B7_OS_MCCFR": "0/10"
+  },
+  "Q3_mean_idle_loss": -0.0049544249772,
+  "Q3_idle_under_002_Jmax": 10
+}

@@ -1,0 +1,11 @@
+{
+  "joint_attainment": false,
+  "constraints": 8091,
+  "variables": 33255,
+  "exact_zero_min_loss": 18.94663058050715,
+  "exact_zero_max_recall": 0.7599522222222223,
+  "inspected_paths": 71400000,
+  "baseline_paths": 4200000,
+  "B0_match_verified": true,
+  "fit_used_for_inference": false
+}

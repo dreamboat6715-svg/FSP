@@ -1,0 +1,111 @@
+g++ -pipe -I../src -O3 -march=native -ffp-contract=off -std=c++17 -fopenmp -c test_project.cpp -o build_test_i35kbn4t\test_project.o
+g++ -pipe -fopenmp build_test_i35kbn4t\test_project.o -o build_test_i35kbn4t\test_project.exe
+build_test_i35kbn4t\test_project.exe
+Passed: nine vote states, 2304 final-slot cases, information masks, scope
+g++ -pipe -I../src -O3 -march=native -ffp-contract=off -std=c++17 -fopenmp -c test_balance.cpp -o build_test_i35kbn4t\test_balance.o
+g++ -pipe -fopenmp build_test_i35kbn4t\test_balance.o -o build_test_i35kbn4t\test_balance.exe
+build_test_i35kbn4t\test_balance.exe
+Passed 10368 two-slot cases and eight 200000-draw frequency checks
+C:\Python312\python.exe -B -X utf8 compare.py
+      method     W_est      W_hi  false_sw     stop  brake  script_mean_loss
+B0_NoInspect 41.603959 41.856410  0.000000 1.000000    1.0         31.169966
+   B1_Random 40.637664 41.856410  0.233105 0.998137    1.0         28.448470
+B2_AgeGreedy 34.394868 35.532914  0.015232 1.000000    1.0         18.730146
+  B3_VoIRule 41.317367 41.856410  0.663287 1.000000    1.0         24.701015
+B4_NominalBR 39.687933 40.536174  0.364598 1.000000    1.0         26.749757
+    B5_MixBR 34.241711 35.285505  0.277403 1.000000    1.0         18.379492
+    B6_FSP_Q 34.770690 35.907221  0.051345 0.993092    1.0         20.033006
+ B7_OS_MCCFR 33.865503 35.154706  0.002143 0.990750    1.0         20.531459
+    Cert_FSP 36.034143 37.125281  0.013927 0.993765    1.0         22.409044
+    FSP_Mode 33.905062 35.164404  0.006962 0.990583    1.0         18.925549
+ FSP_Project 33.829348 35.105915  0.000042 0.990238    1.0         18.416946
+   FSP_Quiet 34.160652 35.328905  0.000000 1.000000    1.0         18.465853
+  Rule_Prior 33.829348 35.105915  0.000042 0.990238    1.0         18.416946
+   FSP_Local 33.839217 35.117782  0.004642 0.990577    1.0         18.405435
+     method      W_lo     W_est      W_hi  brake     stop  false_sw  cool_hit  unfinished  idle_loss  idle_false_sw  nominal_loss  script_mean_loss  seeds
+FSP_Project 32.625677 33.829322 35.105915    1.0 0.990235  0.000042  0.591582    0.820998  -0.001126       0.014515     30.133365         18.416946     20
+   FSP_Care 32.957007 34.160652 35.675530    1.0 1.000000  0.000000  0.587418    0.829278  -0.001400       0.004628     30.427074         23.925539     20
+  FSP_Mixed 32.625726 33.829371 35.113599    1.0 0.990237  0.000000  0.591533    0.821003  -0.001126       0.014515     30.133399         20.496896     20
+FSP_Reserve 32.957007 34.160652 35.596506    1.0 1.000000  0.000000  0.587418    0.829278  -0.001126       0.014515     30.133399         23.876637     20
+      method      loss    brake     stop  false_sw
+B0_NoInspect 31.169966 0.867624 0.835058  0.000000
+   B1_Random 28.448470 0.886287 0.801652  0.154403
+B2_AgeGreedy 18.730146 0.958039 0.678959  0.135628
+  B3_VoIRule 24.701015 0.867624 0.833603  0.024867
+B4_NominalBR 26.749757 0.886125 0.800988  0.149516
+    B5_MixBR 18.379492 0.958364 0.669765  0.155436
+    B6_FSP_Q 20.033006 0.952789 0.684093  0.180325
+ B7_OS_MCCFR 20.531459 0.950094 0.692934  0.192665
+    Cert_FSP 22.409044 0.923429 0.732810  0.139457
+    FSP_Mode 18.925549 0.958364 0.670963  0.187313
+ FSP_Project 18.416946 0.958364 0.672221  0.135464
+   FSP_Quiet 18.465853 0.958364 0.673850  0.133808
+  Rule_Prior 18.416946 0.958364 0.672221  0.135464
+   FSP_Local 18.405435 0.958364 0.670926  0.136751
+    FSP_Care 23.925539 0.867624 0.835058  0.000000
+   FSP_Mixed 20.496896 0.923674 0.733639  0.072204
+ FSP_Reserve 23.876637 0.867624 0.833430  0.001648
+equal first decisions: 20 /20, replay {'seed': 1000, 'compared_methods': 9, 'numeric_fields': 38, 'max_absolute_error': 4.997918523486078e-09}
+C:\Python312\python.exe -B -X utf8 validation.py
+       method     W_est      W_hi      loss    brake  false_sw     stop  cool_hit  unfinished
+ B0_NoInspect 41.600616 41.856908 31.167180 0.867565  0.000000 0.835108  0.000000    1.500048
+    B1_Random 40.634206 41.856908 28.443873 0.886014  0.154123 0.801681  0.183684    1.229004
+ B2_AgeGreedy 34.375365 35.534723 18.720920 0.957913  0.135351 0.678920  0.863756    0.258129
+   B3_VoIRule 41.315577 41.856908 24.696445 0.867565  0.024829 0.833663  0.616719    0.506929
+ B4_NominalBR 39.672779 40.538083 26.749240 0.886012  0.148979 0.801213  0.326881    0.961211
+     B5_MixBR 34.245160 35.305859 18.372645 0.958246  0.169141 0.669780  0.858488    0.244536
+     B6_FSP_Q 34.691079 35.862768 19.952085 0.952931  0.175986 0.684196  0.715792    0.446852
+  B7_OS_MCCFR 33.837784 35.152304 20.539218 0.949688  0.194919 0.694348  0.615339    0.530709
+     Cert_FSP 35.808544 36.994870 22.456709 0.925192  0.144951 0.729728  0.523954    0.655452
+  FSP_Balance 33.826891 35.128303 20.396096 0.922635  0.074654 0.730845  0.788745    0.293526
+     FSP_Care 34.139288 35.677446 23.915575 0.867565  0.000000 0.835108  0.672851    0.379813
+FSP_Efficient 34.136064 35.239466 18.368817 0.958246  0.117518 0.669777  0.854991    0.243711
+    FSP_Mixed 33.827151 35.127942 20.382638 0.925453  0.074689 0.730477  0.788798    0.293483
+   Rule_Fixed 33.809899 35.116007 20.420149 0.922229  0.074103 0.731651  0.787958    0.294109
+   FSP_Screen 33.826760 35.120115 18.408903 0.958246  0.115900 0.672153  0.854179    0.244894
+  FSP_Project 33.826942 35.119724 18.408700 0.958246  0.135363 0.672111  0.856050    0.244806
+   Rule_Prior 33.809908 35.108883 18.409779 0.958246  0.135281 0.672231  0.855997    0.244856
+  panel           metric     delta     ci_lo     ci_hi  wins  ties     holm
+     E3            W_est -1.981653 -2.098891 -1.881635    20     0 0.003113
+     E3             W_hi -1.866567 -1.962450 -1.778188    20     0 0.003113
+     E3            brake  0.000000  0.000000  0.000000     0    20 1.000000
+     E3         cool_hit  0.151460  0.140183  0.165417     0     0 0.003113
+     E3         false_sw -0.029022 -0.063095 -0.010748    19     0 0.021910
+     E3    idle_false_sw -0.003427 -0.004215 -0.002307    19     0 0.021910
+     E3        idle_loss  0.004338  0.003114  0.005240     1     0 0.021910
+     E3     nominal_loss -2.901614 -3.071578 -2.760304    20     0 0.003113
+     E3 script_mean_loss -2.060614 -2.202655 -1.905463    20     0 0.003113
+     E3             stop -0.002935 -0.003907 -0.001745    19     0 0.021910
+     E3       unfinished -0.309145 -0.337054 -0.286647    20     0 0.003113
+common6            brake -0.002558 -0.004346 -0.000845    13     0 1.000000
+common6         cool_hit  0.264791  0.254121  0.275674     0     0 0.003113
+common6         false_sw -0.070297 -0.075391 -0.064791    20     0 0.003113
+common6             loss -2.060614 -2.205109 -1.906095    20     0 0.003113
+common6             stop  0.001117 -0.001816  0.004246     9     0 1.000000
+common6       unfinished -0.361926 -0.378803 -0.345650    20     0 0.003113
+Equal first actions of projection and prior 19
+C:\Python312\python.exe -B -X utf8 frontier.py
+ fit  test    objective      loss    brake     stop  false_sw  cool_hit  unfinished  actions
+3275  3275     min_loss 18.386279 0.957622 0.670783  0.120639  0.855550    0.244078 1.650511
+3275  3275    min_brake 29.463385 0.867478 0.835200  0.150422  0.142067    1.232450 1.000000
+3275  3275 min_false_sw 29.468345 0.867478 0.835200  0.000000  0.141661    1.233244 0.500000
+3275  3275      limit_0 23.908462 0.867478 0.835200  0.000000  0.672406    0.379361 0.833333
+3275  3275   limit_0.01 23.427801 0.876111 0.821012  0.010000  0.688268    0.367586 0.864082
+3275  3275   limit_0.02 22.947140 0.884745 0.806823  0.020000  0.704131    0.355810 0.894830
+3275  3275  limit_0.075 20.303505 0.932230 0.728787  0.075000  0.791376    0.291045 1.063947
+3275  3275   limit_0.15 18.386279 0.957622 0.670783  0.122789  0.855978    0.244078 1.760056
+3275  3275   limit_0.25 18.386279 0.957622 0.670783  0.122789  0.855978    0.244078 1.760056
+3275  3275   limit_0.35 18.386279 0.957622 0.670783  0.122789  0.855978    0.244078 1.760056
+3275  3275    limit_1.0 18.386279 0.957622 0.670783  0.120639  0.855550    0.244078 1.650511
+3275  3275  brake_first 23.624076 0.867478 0.825606  0.012856  0.682406    0.372317 1.519700
+C:\Python312\python.exe -B -X utf8 charts.py
+MERG NOT subset; don't know how to subset; dropped
+MERG NOT subset; don't know how to subset; dropped
+MERG NOT subset; don't know how to subset; dropped
+MERG NOT subset; don't know how to subset; dropped
+C:\Python312\python.exe -B -X utf8 final_charts.py
+MERG NOT subset; don't know how to subset; dropped
+MERG NOT subset; don't know how to subset; dropped
+C:\Python312\python.exe -B -X utf8 numeric/verify.py
+{'archived_endpoints': 400, 'archived_checkpoints': 8000, 'archived_episodes': 800000000, 'player_snapshots_available': False, 'known_model_rational_check': True, 'mixed_toy_check': True, 'unique_draw_panels': 200, 'distinct_numerical_draws': 400000000, 'new_physical_episodes': 0, 'evaluated_fits': 600, 'rerun_seed_method_pairs': 18, 'peak_difference': 0.0, 'sampled_bounds_claimed': False, 'strict_passed': True}
+All checks passed.

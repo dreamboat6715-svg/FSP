@@ -1,0 +1,82 @@
+{
+  "e3": {
+    "old_min_p": 0.001953125,
+    "old_min_holm": 0.109375,
+    "old_brake_ones": 89,
+    "old_rows": 90,
+    "old_native_means": {
+      "B_out": 11.002231889,
+      "W_est": 35.775305196,
+      "rounds": 18.6
+    },
+    "new_brake_ones": 379,
+    "new_rows": 380,
+    "new_brake_exceptions": [
+      {
+        "method": "B7_OS_MCCFR",
+        "seed": 7164,
+        "brake": 0.9999666666666668
+      }
+    ],
+    "native_means": {
+      "B_out": 11.21213074315336,
+      "B_out_over_Jmax": 0.062289615239740845,
+      "rounds": 18.65,
+      "selected_round": 17.75,
+      "table_rows": 5981.5,
+      "train_episodes": 8000000.0
+    }
+  },
+  "scenarios": {
+    "n_common": 2660,
+    "total_reduction": 4.039555312469656,
+    "share_s3_s4_percent": 67.29543333245951
+  },
+  "dev_exposure": 7140000,
+  "dev_seeds": [
+    6370,
+    6371
+  ],
+  "policy_means": {
+    "n_history": 414.0,
+    "diff_rows": 68.65,
+    "largest_TV": 0.7280384893146327,
+    "root_TV": 0.034698629416275974
+  },
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 20261219,
+  "source_sha256": {
+    "results/tierB_results.csv": "60a0a003f5023d37727bbfdb6e02cef1e6a741b16135ac8e64f4eeb4af28720f",
+    "defense_revision/results/confirm/ok.json": "0048ea992807d86ab15b8bf63f3fa804550f57871faf5721b33844e2c6a868c7",
+    "defense_revision/results/confirm/raw.csv": "a6255ce02474f74c8adfcda4e91bfb9627a418fd612ab9c4c40af7428f0d1d6f",
+    "defense_revision/results/replication/ok.json": "5682c82ce29971888032e4613fc390deec896f1da98983bf43e87404e65ea796",
+    "defense_revision/results/replication/raw.csv": "23fd62e8ce7a6c3a19c8c348de408f86221a67a35355aa593182a78ee7994df1",
+    "single_fsp/data/ok.json": "4d4b8d4fdb2c37f8825f18f2f7213e292f760a7a4bf390ac945bdb2c18e4e967",
+    "single_fsp/data/raw.csv": "0edca13c68e2e60f58f4e223b4b1789dc54b8a92881cb50e70abe703a618a0a4",
+    "single_fsp/data/common.csv": "39afb51e9e49c516be7f7628962458eb90c0169c95cb012544530dbbcb3019a6",
+    "single_fsp/data/protocol.json": "881fc2897c4a99d40f81037bbeb58cb1584f7a1d7799dd0dc8f2614d9adb5502",
+    "single_fsp/development.csv": "4ccda9d600129a403bad4dcc9a72bcbe857b61915a2c4fd6ee12a58154826855",
+    "single_fsp/summary/policy_checks.csv": "cae1965cd42f0b0d7b7efaa88e756d2a891054dfde22dca3d3ff1355e6654522",
+    "results/summary_E3_paired.csv": "05b2f28d75cc527447025ba0817008383ca8e82da3e7da217ce9192d3b4da6bb",
+    "results/summary_E3_separation.csv": "a8a6f5850bc6c05e3631d181e6657b326c9c4f518b3af325c9301382cd7d4953",
+    "single_fsp/summary/scenarios.csv": "26f9a2880d5373395df6d2c2ac404d277bdeed94e1594af5c39ecc978592559b",
+    "single_fsp/summary/overview.csv": "088118c93d2fd8cd77421942caff642a593a503543aba66055ffce6db52251ae",
+    "single_fsp/summary/paired.csv": "7ff38abfc3fccc774f9100408dffa9e2a516b77125e00b110037aaa5660b290f",
+    "defense_revision/results/confirm/plan.json": "0bcbb5ff24156eb77df33782459c6e18f37185c3e3668915716ecf5a721ebd34",
+    "defense_revision/results/replication/plan.json": "eeaba66f9ba85599b430f81a4b7d98341f24a24512ed1e2081c739d33ebf2fd2",
+    "defense_revision/final/paired.csv": "48169ae3a27184770ce280402155bdb600d1d03d1219399d501a297219573ba2"
+  },
+  "rows": {
+    "old_1000_holm56": 56,
+    "old_1000_separation": 8,
+    "e3_7150_pairs": 160,
+    "e3_7150_holm8": 8,
+    "e3_7150_means": 9,
+    "scenarios_7150": 133,
+    "brake_7150": 7,
+    "sensitivity_7150": 19,
+    "ablation_7150": 3,
+    "contributions_7150": 6,
+    "batch_checks": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "plots": 2,
+  "series": 8,
+  "unique_summaries": 80,
+  "points_per_line": 20,
+  "png_dimensions": [
+    4968,
+    2015
+  ],
+  "hashes": {
+    "convergence.csv": "8a1e22d95973e6dff52c504730d00d80df1b773cef19538365dabdb8d49eeb8b",
+    "convergence.png": "a88a65324ab287d4dcba00f61e7bf7011f0a861cf32e3d6f1b044622fa60db80",
+    "convergence.pdf": "46d0651f7756927e3801ec7343bf22ea6c849e1440f518ed589400d6979625d1"
+  }
+}

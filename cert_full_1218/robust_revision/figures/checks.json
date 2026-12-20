@@ -1,0 +1,47 @@
+{
+  "comparison": {
+    "png": "5d87dd1c810c57e86eb75a172f91618be6fa376637fde5604319a58314f81180",
+    "pdf": "058f3feed7d5d75ba089601dc9c58b0e4682aeeb9f92fd0d4e7ca0b4ca0b30b8",
+    "pixels": [
+      5312,
+      1744
+    ],
+    "data_points": 27
+  },
+  "heldout": {
+    "png": "951856b7a4a6ce017bd0dbd3e564f4339ed6319425c46ecc8cc7548d9f482ee8",
+    "pdf": "0bcf1933a144e082940b2fe88400821a607c57cfefdde215b09ae573c26ef86e",
+    "pixels": [
+      5312,
+      1744
+    ],
+    "data_points": 27
+  },
+  "ablation": {
+    "png": "3fda42545a9bfd191260f1462b1c8816011d7b27413d6a6fa5a5a823ce2eaf08",
+    "pdf": "f06d49e6b0864e779fbaf5c1b73419f865646f22ef0976f9c1ce1db373edde2b",
+    "pixels": [
+      4000,
+      1360
+    ],
+    "data_points": 6
+  },
+  "bounds": {
+    "png": "979076e4fce7701e98ff74ee566a18fef54a9ebc53d28862ad91c57bf6e1cca0",
+    "pdf": "1e603e2c2867650c9148215873483540339f1411aa62ca420a4b69418f718b60",
+    "pixels": [
+      4320,
+      2688
+    ],
+    "data_points": 36
+  },
+  "convergence": {
+    "png": "8ad85f951ee421e0a7df465957eea53689449c334030eec9f1880da2b189c396",
+    "pdf": "90f91978aa62d1867163b76e6c4f742cfcfe38ed7a31275ed49717cf8b1605bc",
+    "pixels": [
+      4032,
+      1520
+    ],
+    "data_points": 128
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "scope": "archived numerical summaries only",
+  "new_simulator_episodes": 0,
+  "frozen_value": 38.95359223793858,
+  "lp_duality_gap": 1.1102230246251565e-16,
+  "input_hashes": {
+    "results/tierA/lp_summary.json": "f724bf8b0191d2b79af55a6316e5702bb216cbbcedf7d933d55d482ebe038c1b",
+    "results/tierA/lp_val.txt": "5f49f70a64d5815d8e927854ca87b210fd573acca2cf37d7dde12f96cd7f9fc6",
+    "results/tierA/tierA_endpoints.csv": "080221244691786f061ccfde442ae0236b429e07e58fd89e707303ae00007708",
+    "results/tierA/tierA_curves.csv": "967c56eefe3c1018aaad29662b6c2b079117129cef8cf608628bcf9d281f0bbd",
+    "results/summary_tierA.csv": "ff4c65a9033c6ef558c37112c3dc55f036e65619e2f885b564ce3f17077933c4"
+  },
+  "seeds_per_method": 100,
+  "first_seed": 1000,
+  "last_seed": 1099,
+  "distinct_groups": 4,
+  "episodes_per_run": 2000000,
+  "total_archived_episodes": 800000000,
+  "total_endpoints": 400,
+  "total_checkpoints": 8000,
+  "certified_endpoints": 200,
+  "certified_checkpoints": 4000,
+  "certified_checkpoints_covered": 4000,
+  "max_absolute_loss_identity_residual": 5.061423280494637e-09,
+  "min_certificate_slack": 8.890528029999999,
+  "source_flag_comparison_tolerance": 1e-09,
+  "archived_csv_tolerance": 1e-08,
+  "terminal_records_match": true,
+  "summary_fields_matched": true,
+  "bootstrap_seed": 20261219,
+  "bootstrap_draws": 20000,
+  "seed_group_streams": [
+    80,
+    81,
+    82,
+    83
+  ],
+  "shared_flows_between_methods": false,
+  "actual_strategy_snapshots_present": false,
+  "certificates_rederived": false,
+  "tables": {
+    "seed_audit.csv": "f28332395cf060eff80c38152ee6f0b7c553f41ed145249343c490c0ada28d2b",
+    "checkpoint_audit.csv": "95a99bbf180a7d7148e588a529eab89d8b5187c1135ae3b8dc30543ccd085e0c",
+    "convergence.csv": "8a1e22d95973e6dff52c504730d00d80df1b773cef19538365dabdb8d49eeb8b",
+    "endpoints.csv": "e9434ac9ac8a7c7f4532b9387b78c12240bae912c9706d66d769c410c44471a6",
+    "coverage.csv": "3dce5a34da82e9ae7c6f943afc99daffc8f44965b86d887eb41ddc5d313bdbce",
+    "contrasts.csv": "389b9ddb66d0d109b7b4cbe73f4d6a116e151594498f7619e7cfa8cc1b4bfc5b"
+  }
+}

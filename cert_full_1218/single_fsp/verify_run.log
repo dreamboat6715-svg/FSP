@@ -1,0 +1,67 @@
+Running unit
+71400 2153624556339203659
+
+71400 2153624556339203659
+tail 7463 multi 1483 benign 159 blocked 920 invalid 2044
+checked 414 rows and 5000 paired histories
+
+Compiled inputs matched.
+Running frontier
+ development  min_loss  max_recall  zero_fp_min_loss  zero_fp_max_recall  min_fp_if_near_min_loss  min_fp_if_near_top_recall  simultaneous_maxima  independent_of_false_alarm_cap
+        6370 18.342700    0.903972         18.924576            0.761917                 0.036196                   0.009796                False                            True
+        6371 18.316062    0.903994         18.899895            0.757267                 0.035129                   0.009673                False                            True
+           0 18.329420    0.903958         18.912275            0.757308                 0.035663                   0.009681                False                            True
+ fit  check     goal  fpr_limit      loss      fpr   recall
+6370   6371 weighted        1.0 18.407094 0.009567 0.869328
+6371   6370 weighted        1.0 18.433253 0.009800 0.869394
+Running analysis
+                    loss       fpr    recall  loss_rank  fpr_rank  recall_rank      W_est
+method                                                                                   
+B0_NoInspect   31.166610  0.000000  0.000000         19         1           19  41.599931
+B1_Random      28.448434  0.014543  0.291294         18         5           18  40.633726
+B2_AgeGreedy   18.716667  0.035188  0.836566          8        17            3  34.371268
+B3_VoIRule     24.699964  0.020120  0.598298         16        14           15  41.316080
+B4_NominalBR   26.755817  0.019047  0.426967         17         6           17  39.664868
+B5_MixBR       18.369010  0.043085  0.830026          2        19            6  34.271422
+B6_FSP_Q       19.968120  0.030735  0.723967          9        16           12  34.707568
+B7_OS_MCCFR    20.762354  0.019438  0.649387         13         7           13  33.837875
+Cert_FSP       22.489003  0.024378  0.556099         14        15           16  35.895428
+FSP_Balance    20.397499  0.019755  0.751786         10         8            9  33.807211
+FSP_Care       23.913441  0.010018  0.637628         15         2           14  34.134704
+FSP_Efficient  18.362989  0.036207  0.815085          1        18            8  34.131447
+FSP_Mixed      20.442711  0.019755  0.749869         12         8           11  33.807459
+Rule_Fixed     20.409576  0.019755  0.751404         11         8           10  33.807309
+FSP_Screen     18.405094  0.019755  0.817534          5         8            7  33.807300
+FSP_Project    18.404779  0.019755  0.834806          3         8            4  33.807303
+Rule_Prior     18.404779  0.019755  0.834806          3         8            4  33.807303
+FSP_One        18.449448  0.010897  0.868606          6         4            1  34.115426
+Abl_NoFSP      18.453168  0.010068  0.868600          7         3            2  34.133745
+ target       against metric      diff        lo        hi  wins  ties  losses   p_sign     holm
+FSP_One     Abl_NoFSP    fpr  0.000828  0.000725  0.000917     0     0      20 0.000002 0.000103
+FSP_One     Abl_NoFSP   loss -0.003720 -0.004148 -0.003286    20     0       0 0.000002 0.000103
+FSP_One     Abl_NoFSP recall  0.000006 -0.000003  0.000015    10     6       4 0.179565 0.179565
+FSP_One      Cert_FSP    fpr -0.013482 -0.014052 -0.012900    20     0       0 0.000002 0.000103
+FSP_One      Cert_FSP   loss -4.039555 -4.162860 -3.916161    20     0       0 0.000002 0.000103
+FSP_One      Cert_FSP recall  0.312507  0.305155  0.319736    20     0       0 0.000002 0.000103
+FSP_One   FSP_Balance    fpr -0.008858 -0.009030 -0.008678    20     0       0 0.000002 0.000103
+FSP_One   FSP_Balance   loss -1.948052 -1.967903 -1.928712    20     0       0 0.000002 0.000103
+FSP_One   FSP_Balance recall  0.116820  0.116128  0.117539    20     0       0 0.000002 0.000103
+FSP_One FSP_Efficient    fpr -0.025310 -0.025712 -0.024900    20     0       0 0.000002 0.000103
+FSP_One FSP_Efficient   loss  0.086459  0.085052  0.087792     0     0      20 0.000002 0.000103
+FSP_One FSP_Efficient recall  0.053521  0.053331  0.053715    20     0       0 0.000002 0.000103
+Independent checks passed.
+Running feasible
+       target      loss      fpr   recall  feasible  min_fpr_matching_loss_recall  min_loss_matching_fpr_recall  max_recall_matching_loss_fpr
+          all 18.362989 0.000000 0.868606     False                      0.035929                           NaN                           NaN
+       others 18.362989 0.000000 0.868600     False                      0.035929                           NaN                           NaN
+original_nine 18.369010 0.000000 0.836566     False                      0.033426                           NaN                           NaN
+   without_B0 18.362989 0.010018 0.868606     False                      0.035929                     18.453107                           NaN
+      FSP_One 18.449448 0.010897 0.868606      True                      0.010731                     18.448596                      0.868741
+{'joint_attainment': False, 'constraints': 8091, 'variables': 33255, 'exact_zero_min_loss': np.float64(18.94663058050715), 'exact_zero_max_recall': np.float64(0.7599522222222223), 'inspected_paths': 71400000, 'baseline_paths': 4200000, 'B0_match_verified': True, 'fit_used_for_inference': False}
+Running plots
+MERG NOT subset; don't know how to subset; dropped
+MERG NOT subset; don't know how to subset; dropped
+MERG NOT subset; don't know how to subset; dropped
+MERG NOT subset; don't know how to subset; dropped
+Running report
+Rebuild complete. All checks passed.

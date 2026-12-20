@@ -1,0 +1,16 @@
+{
+  "archived_endpoints": 400,
+  "archived_checkpoints": 8000,
+  "archived_episodes": 800000000,
+  "player_snapshots_available": false,
+  "known_model_rational_check": true,
+  "mixed_toy_check": true,
+  "unique_draw_panels": 200,
+  "distinct_numerical_draws": 400000000,
+  "new_physical_episodes": 0,
+  "evaluated_fits": 600,
+  "rerun_seed_method_pairs": 18,
+  "peak_difference": 0.0,
+  "sampled_bounds_claimed": false,
+  "strict_passed": true
+}

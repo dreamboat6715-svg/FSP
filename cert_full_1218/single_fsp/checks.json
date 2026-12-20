@@ -1,0 +1,8 @@
+{
+  "paired_episodes": 71400,
+  "unmodified": "71400 2153624556339203659",
+  "instrumented": "71400 2153624556339203659",
+  "edge_counts": "tail 7463 multi 1483 benign 159 blocked 920 invalid 2044",
+  "policy_checks": "checked 414 rows and 5000 paired histories",
+  "passed": true
+}

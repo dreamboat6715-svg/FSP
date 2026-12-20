@@ -1,0 +1,9 @@
+﻿baseline,certified_sep_seeds,reverse_sep_seeds,overlap_seeds,total_seeds,mean_Wlo_minus_Whi,point_win_seeds,mean_West_reduction
+B0_NoInspect,10,0,0,10,3.493269129,10,5.826118335
+B1_Random,10,0,0,10,2.524479477,10,4.857328683
+B2_AgeGreedy,0,0,10,10,-3.731437367,0,-1.398588163
+B3_VoIRule,10,0,0,10,3.211936264,10,5.544785471
+B4_NominalBR,10,0,0,10,1.568727051,10,3.901576253
+B5_MixBR,0,0,10,10,-3.7992329,0,-1.466383692
+B6_FSP_Q,0,0,10,10,-3.464019054,0,-1.13116985
+B7_OS_MCCFR,0,0,10,10,-4.254929093,0,-1.92207989

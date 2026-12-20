@@ -1,0 +1,10 @@
+/.venv/
+/runs/
+__pycache__/
+*.py[cod]
+*.o
+*.exe
+/build/
+/cert_full_1218/build/
+**/build_*/
+.DS_Store

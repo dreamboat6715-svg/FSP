@@ -1,0 +1,63 @@
+{
+  "objective": [
+    1.0,
+    10.0,
+    -10.0
+  ],
+  "tau": 0.02,
+  "uniform_fraction": 0.1,
+  "dev_seeds": [
+    6370,
+    6371
+  ],
+  "test_seeds": [
+    7150,
+    7169
+  ],
+  "per_seed_episodes": 8000000,
+  "methods": 19,
+  "primary": "FSP_One",
+  "support": 414,
+  "optimal_summed_cost": 9.821637213215562,
+  "targets": [
+    "mean_loss",
+    "idle_episode_fpr",
+    "attack_episode_recall"
+  ],
+  "test": "All 18 pairwise primary comparisons x 3 metrics. Holm two-sided sign tests over 54 comparisons.",
+  "upper": 600000,
+  "lower": 30000,
+  "candidates": 10,
+  "reference": 150000,
+  "family": 800,
+  "hashes": {
+    "src/baselines_game.hpp": "81a1a8889393556aeaafc04b32d5016a0591d6086c54e6e4ee609e82a8d5585c",
+    "src/encoding.hpp": "4c06a32c1d75a639e985450fb5d6ba63ae36af848689f505d2a015b5c2b43049",
+    "src/evaluator.hpp": "3a93fa4b8b4c4349f4e1e64a27027e419e1d7797ab6141514d4695ab15589327",
+    "src/fsp_cert.hpp": "8399acff90028380e10b60e769cad5dbb0440a194d49879fdf019f0ede0d1b7f",
+    "src/heuristics.hpp": "a8b87f305c4d8bd979e3089e821e295f15d71590509a557c7490aec73566a9cb",
+    "src/orlc.hpp": "7c27e2e7d5dfd9a7fd89277bb1ee1fd50708ea7af7e95b23fd06cb9e8e451cbc",
+    "src/rng.hpp": "a89a3ca31b6374dd323a3dca56c49eaf2fb62b0d0a3fde5fefc42689b41134dc",
+    "src/sim.hpp": "d0e01b7e51f7bd03ac86fbeba4d93bc90d058f96aa7adf902394854003ec66a8",
+    "src/run_tierB.cpp": "fab3fcdca8dbd6d6f2a5c5dc92f9588c428c44fb64fbdc37ec55a9e2a19f3b55",
+    "defense_revision/final_run.py": "b6033d87261b606270af145570868d3ea734b64343ef8f78cdcac92abaf69967",
+    "defense_revision/run.py": "f4b586b3a144fed07ebd328f09ded99c8a9873ab52b5b8bf22b43ced94f621ad",
+    "defense_revision/project.hpp": "5db3cab3759a918579214aba51188bf96f0a0ddda003df810413d75ff9443d9b",
+    "defense_revision/balance.hpp": "e7edd4479a96edb5b63d5ac886378558aa7c18cb489b67dc6f6bced3e861b455",
+    "defense_revision/frontier.cpp": "b53a2101aca32534a43afbe1edf2b47801e47eb07885b9e71779a638b661481f",
+    "single_fsp/fixture.py": "ddb2a544d8370af6d3f377c53193caf584a47c6e5c7568e6032e958937d49f47",
+    "single_fsp/confirm.py": "6027b5cfc569a904b3ef41326f5ad8aa3c653f62854d3c52547fefc3f1b9c573",
+    "single_fsp/one.hpp": "f192ab19b197be889c0f274e40e48cb6d179536d032e7cacebdc938d87a191a4",
+    "single_fsp/audit.hpp": "13005a8d4773c369870782711196ba800e47fe9d9fa6c977f79addd35a10b51a",
+    "single_fsp/fit.py": "803b44bb9cb9f77d36933b181bef33d53eb25e0856cf98fc665e386618d6b800",
+    "single_fsp/freeze.py": "4bb16fcebe1bb742a3e2ae725012363754ce4bf30b607f75f0a27d8e46027c53",
+    "single_fsp/prior.csv": "d3418c4a8bfb4d37b9160456865dc9773091b95cf101f93c34a5356c729ebbf6",
+    "single_fsp/spec.json": "6784fae6fa358c0cc8ad5defd7e1a6be9b69f25a31a8d479ee8ec8ff7b20f8bf",
+    "single_fsp/development.csv": "4ccda9d600129a403bad4dcc9a72bcbe857b61915a2c4fd6ee12a58154826855"
+  },
+  "compiled": {
+    "measure.hpp": "e93b71bc02ff57a901c97b3ec3ce6a152a127e0d1bd7bb2e7d1c7ee8fbde71fa",
+    "driver.cpp": "bfa0500e69ae03f97a28b01a7b9dacd170679713aaaf9df00eef653bb33bbfe7",
+    "sim.hpp": "7fd6f7d89c749afa44940e747d842216fd1301d4cac87bab643a86048eafb114"
+  }
+}
