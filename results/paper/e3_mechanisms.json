@@ -1,0 +1,86 @@
+{
+  "variants": {
+    "Full_Baseline": {
+      "J0_mean": 177.34844375,
+      "CFSP_W_lo": 24.588392297873686,
+      "B3_W_lo": 22.483443180128816,
+      "B4a_W_lo": 30.35728523422597,
+      "advantage_vs_B3": -2.1049491177448694,
+      "advantage_vs_B4a": 5.768892936352284,
+      "CFSP_on_fixed_S1": 23.90165277777778,
+      "B4a_on_fixed_S1": 20.866833333333332,
+      "price_of_robustness_S1": 3.034819444444448
+    },
+    "Off_M1_Persistence": {
+      "J0_mean": 177.34844375,
+      "CFSP_W_lo": 25.28648102048524,
+      "B3_W_lo": 22.483443180128816,
+      "B4a_W_lo": 30.36202889908309,
+      "advantage_vs_B3": -2.8030378403564242,
+      "advantage_vs_B4a": 5.075547878597849,
+      "CFSP_on_fixed_S1": 24.149041666666665,
+      "B4a_on_fixed_S1": 20.866833333333332,
+      "price_of_robustness_S1": 3.282208333333333
+    },
+    "Off_M2_Cooldown": {
+      "J0_mean": 177.34844375,
+      "CFSP_W_lo": 24.292546991926212,
+      "B3_W_lo": 22.483443180128816,
+      "B4a_W_lo": 30.175675486324348,
+      "advantage_vs_B3": -1.8091038117973959,
+      "advantage_vs_B4a": 5.883128494398136,
+      "CFSP_on_fixed_S1": 23.885277777777777,
+      "B4a_on_fixed_S1": 20.885097222222225,
+      "price_of_robustness_S1": 3.000180555555552
+    },
+    "Off_M2b_BetaFeedback": {
+      "J0_mean": 177.34844375,
+      "CFSP_W_lo": 27.704249792915974,
+      "B3_W_lo": 20.76910721602363,
+      "B4a_W_lo": 28.79129589469024,
+      "advantage_vs_B3": -6.935142576892343,
+      "advantage_vs_B4a": 1.0870461017742663,
+      "CFSP_on_fixed_S1": 26.045916666666667,
+      "B4a_on_fixed_S1": 20.866833333333332,
+      "price_of_robustness_S1": 5.179083333333335
+    },
+    "Off_M3_TightMargin": {
+      "J0_mean": 177.0,
+      "CFSP_W_lo": 0.07214949073444471,
+      "B3_W_lo": 0.0004963730646071921,
+      "B4a_W_lo": 0.09806661907637511,
+      "advantage_vs_B3": -0.07165311766983752,
+      "advantage_vs_B4a": 0.0259171283419304,
+      "CFSP_on_fixed_S1": 0.0,
+      "B4a_on_fixed_S1": 0.0,
+      "price_of_robustness_S1": 0.0
+    },
+    "Off_M4_BenignOutage": {
+      "J0_mean": 177.0,
+      "CFSP_W_lo": 26.532205755659405,
+      "B3_W_lo": 23.75,
+      "B4a_W_lo": 31.644768320146927,
+      "advantage_vs_B3": -2.7822057556594046,
+      "advantage_vs_B4a": 5.112562564487522,
+      "CFSP_on_fixed_S1": 24.189819444444442,
+      "B4a_on_fixed_S1": 20.282666666666668,
+      "price_of_robustness_S1": 3.9071527777777746
+    },
+    "Off_M5_ResourceCap": {
+      "J0_mean": 177.34844375,
+      "CFSP_W_lo": 24.588392297873686,
+      "B3_W_lo": 22.483443180128816,
+      "B4a_W_lo": 30.35728523422597,
+      "advantage_vs_B3": -2.1049491177448694,
+      "advantage_vs_B4a": 5.768892936352284,
+      "CFSP_on_fixed_S1": 23.90165277777778,
+      "B4a_on_fixed_S1": 20.866833333333332,
+      "price_of_robustness_S1": 3.034819444444448
+    }
+  },
+  "negative_control_fixed_S1": {
+    "CFSP_loss_on_S1": 23.90165277777778,
+    "B4a_loss_on_S1": 20.866833333333332,
+    "price_of_robustness": 3.034819444444448
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "disclaimer": "Out-of-model stress tests (OOM1\u2013OOM3) intentionally violate the training game's model assumptions (Section III-F) and therefore lie strictly outside Theorem 1's finite-sample certificate guarantee; only empirical worst-case degradation is reported.",
+  "scalability_sweep": {
+    "T=3": {
+      "T": 3,
+      "M": 2,
+      "anom_levels": 2,
+      "beta_bins": 2,
+      "J_max": 225.0,
+      "J0_mean": 177.43331666666666,
+      "Phi_D": 9.54,
+      "Phi_A": 13.08,
+      "B_out_over_Jmax": 0.05496138428388453,
+      "B_out_tasks": 12.36631146387402,
+      "W_lo": 30.570614573088683,
+      "W_hi": 31.870050294013282,
+      "attacker_cert_width": 1.299435720924599,
+      "fallback_rate": 0.0,
+      "stored_histories_D": 117,
+      "stored_histories_A": 112,
+      "regime": "Dual-Certified"
+    },
+    "T=4": {
+      "T": 4,
+      "M": 2,
+      "anom_levels": 2,
+      "beta_bins": 2,
+      "J_max": 225.0,
+      "J0_mean": 177.455,
+      "Phi_D": 35.76,
+      "Phi_A": 38.05,
+      "B_out_over_Jmax": 0.18789397864330537,
+      "B_out_tasks": 42.276145194743705,
+      "W_lo": 28.664532740434765,
+      "W_hi": 31.772408533708756,
+      "attacker_cert_width": 3.1078757932739904,
+      "fallback_rate": 0.0043,
+      "stored_histories_D": 1706,
+      "stored_histories_A": 859,
+      "regime": "Dual-Certified"
+    },
+    "T=5": {
+      "T": 5,
+      "M": 2,
+      "anom_levels": 2,
+      "beta_bins": 2,
+      "J_max": 225.0,
+      "J0_mean": 177.34785,
+      "Phi_D": 90.97,
+      "Phi_A": 83.39,
+      "B_out_over_Jmax": 0.24333333333333318,
+      "B_out_tasks": 54.749999999999964,
+      "W_lo": 27.486861501831612,
+      "W_hi": 41.74057384658175,
+      "attacker_cert_width": 14.253712344750141,
+      "fallback_rate": 0.02312,
+      "stored_histories_D": 11004,
+      "stored_histories_A": 3023,
+      "regime": "Attacker-Side Certified"
+    },
+    "T=6": {
+      "T": 6,
+      "M": 2,
+      "anom_levels": 2,
+      "beta_bins": 2,
+      "J_max": 225.0,
+      "J0_mean": 177.31114166666666,
+      "Phi_D": 156.71,
+      "Phi_A": 136.11,
+      "B_out_over_Jmax": 0.24333333333333318,
+      "B_out_tasks": 54.749999999999964,
+      "W_lo": 23.09162912368343,
+      "W_hi": 48.16851594482358,
+      "attacker_cert_width": 25.076886821140153,
+      "fallback_rate": 0.1076,
+      "stored_histories_D": 36227,
+      "stored_histories_A": 5983,
+      "regime": "Attacker-Side Certified"
+    },
+    "T=8": {
+      "T": 8,
+      "M": 2,
+      "anom_levels": 2,
+      "beta_bins": 2,
+      "J_max": 225.0,
+      "J0_mean": 175.2727625,
+      "Phi_D": 287.48,
+      "Phi_A": 255.14,
+      "B_out_over_Jmax": 0.2516666666666665,
+      "B_out_tasks": 56.62499999999996,
+      "W_lo": 14.743324571686127,
+      "W_hi": 49.0581671454149,
+      "attacker_cert_width": 34.31484257372877,
+      "fallback_rate": 0.283225,
+      "stored_histories_D": 117378,
+      "stored_histories_A": 13182,
+      "regime": "Trivialized"
+    },
+    "Enc_2x2": {
+      "T": 5,
+      "M": 2,
+      "anom_levels": 2,
+      "beta_bins": 2,
+      "J_max": 225.0,
+      "J0_mean": 177.34785,
+      "Phi_D": 90.97,
+      "Phi_A": 83.39,
+      "B_out_over_Jmax": 0.24333333333333318,
+      "B_out_tasks": 54.749999999999964,
+      "W_lo": 27.486861501831612,
+      "W_hi": 41.74057384658175,
+      "attacker_cert_width": 14.253712344750141,
+      "fallback_rate": 0.02312,
+      "stored_histories_D": 11004,
+      "stored_histories_A": 3023,
+      "regime": "Attacker-Side Certified"
+    },
+    "Enc_3x3": {
+      "T": 5,
+      "M": 2,
+      "anom_levels": 3,
+      "beta_bins": 3,
+      "J_max": 225.0,
+      "J0_mean": 177.34785,
+      "Phi_D": 130.86,
+      "Phi_A": 83.39,
+      "B_out_over_Jmax": 0.24333333333333318,
+      "B_out_tasks": 54.749999999999964,
+      "W_lo": 24.283559315706665,
+      "W_hi": 41.16753328373764,
+      "attacker_cert_width": 16.883973968030975,
+      "fallback_rate": 0.11212000000000001,
+      "stored_histories_D": 29391,
+      "stored_histories_A": 2999,
+      "regime": "Attacker-Side Certified"
+    },
+    "Enc_5x5": {
+      "T": 5,
+      "M": 2,
+      "anom_levels": 5,
+      "beta_bins": 5,
+      "J_max": 225.0,
+      "J0_mean": 177.34785,
+      "Phi_D": 143.53,
+      "Phi_A": 83.39,
+      "B_out_over_Jmax": 0.24333333333333318,
+      "B_out_tasks": 54.749999999999964,
+      "W_lo": 25.38230817426474,
+      "W_hi": 40.689927437696355,
+      "attacker_cert_width": 15.307619263431615,
+      "fallback_rate": 0.16972,
+      "stored_histories_D": 38764,
+      "stored_histories_A": 3014,
+      "regime": "Attacker-Side Certified"
+    },
+    "M=3_T5": {
+      "T": 5,
+      "M": 3,
+      "anom_levels": 2,
+      "beta_bins": 2,
+      "J_max": 300.0,
+      "J0_mean": 236.34670833333334,
+      "Phi_D": 137.88,
+      "Phi_A": 102.08,
+      "B_out_over_Jmax": 0.24333333333333318,
+      "B_out_tasks": 72.99999999999996,
+      "W_lo": 32.7228362711363,
+      "W_hi": 64.2928351486537,
+      "attacker_cert_width": 31.569998877517392,
+      "fallback_rate": 0.12771999999999997,
+      "stored_histories_D": 40537,
+      "stored_histories_A": 4238,
+      "regime": "Attacker-Side Certified"
+    }
+  },
+  "out_of_model_stress": {
+    "OOM1_UnquantizedBeta": {
+      "J0_mean": 177.3401375,
+      "methods": {
+        "Certified_FSP": {
+          "W_lo_stressed": 23.590009001283207,
+          "W_mean_stressed": 23.741125,
+          "idle_overhead_stressed": -0.006625,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.0238
+        },
+        "B1_AFS": {
+          "W_lo_stressed": 25.67378454903773,
+          "W_mean_stressed": 25.888291666666667,
+          "idle_overhead_stressed": -0.00175,
+          "braking_prob_stressed": 0.9501666666666667,
+          "fallback_rate_stressed": 0.0
+        },
+        "B3_IUI": {
+          "W_lo_stressed": 20.812162740798573,
+          "W_mean_stressed": 20.917166666666667,
+          "idle_overhead_stressed": 0.0,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.0
+        },
+        "B4b_DR_RL": {
+          "W_lo_stressed": 31.434891587409975,
+          "W_mean_stressed": 31.4625,
+          "idle_overhead_stressed": -0.007416666666666667,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.02353333333333333
+        },
+        "B5_VanFSP": {
+          "W_lo_stressed": 30.933879996567736,
+          "W_mean_stressed": 31.0055,
+          "idle_overhead_stressed": -0.001625,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.0023333333333333335
+        }
+      }
+    },
+    "OOM2_DoubledOutage": {
+      "J0_mean": 177.682175,
+      "methods": {
+        "Certified_FSP": {
+          "W_lo_stressed": 23.875617936489135,
+          "W_mean_stressed": 24.020833333333332,
+          "idle_overhead_stressed": -0.025041666666666667,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.025733333333333334
+        },
+        "B1_AFS": {
+          "W_lo_stressed": 25.715976650485178,
+          "W_mean_stressed": 25.931708333333333,
+          "idle_overhead_stressed": -0.012833333333333334,
+          "braking_prob_stressed": 0.9636666666666667,
+          "fallback_rate_stressed": 0.0
+        },
+        "B3_IUI": {
+          "W_lo_stressed": 21.32227823456254,
+          "W_mean_stressed": 21.429458333333333,
+          "idle_overhead_stressed": 0.0,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.0
+        },
+        "B4b_DR_RL": {
+          "W_lo_stressed": 31.18589931262493,
+          "W_mean_stressed": 31.223166666666668,
+          "idle_overhead_stressed": -0.025541666666666667,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.025600000000000005
+        },
+        "B5_VanFSP": {
+          "W_lo_stressed": 30.636271074803204,
+          "W_mean_stressed": 30.709208333333333,
+          "idle_overhead_stressed": -0.008291666666666666,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.0027333333333333333
+        }
+      }
+    },
+    "OOM3_DualLinkAttack": {
+      "J0_mean": 177.3401375,
+      "methods": {
+        "Certified_FSP": {
+          "W_lo_stressed": 24.980139333885273,
+          "W_mean_stressed": 25.16175,
+          "idle_overhead_stressed": -0.006625,
+          "braking_prob_stressed": 0.9931666666666666,
+          "fallback_rate_stressed": 0.019633333333333332
+        },
+        "B1_AFS": {
+          "W_lo_stressed": 27.06405565588267,
+          "W_mean_stressed": 27.209291666666665,
+          "idle_overhead_stressed": -0.00175,
+          "braking_prob_stressed": 0.9983333333333333,
+          "fallback_rate_stressed": 0.0
+        },
+        "B3_IUI": {
+          "W_lo_stressed": 23.40331447070017,
+          "W_mean_stressed": 23.43025,
+          "idle_overhead_stressed": 0.0,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.0
+        },
+        "B4b_DR_RL": {
+          "W_lo_stressed": 30.60546183137808,
+          "W_mean_stressed": 30.634333333333334,
+          "idle_overhead_stressed": -0.007416666666666667,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.00016666666666666666
+        },
+        "B5_VanFSP": {
+          "W_lo_stressed": 30.932020537552148,
+          "W_mean_stressed": 31.003833333333333,
+          "idle_overhead_stressed": -0.001625,
+          "braking_prob_stressed": 1.0,
+          "fallback_rate_stressed": 0.0023333333333333335
+        }
+      }
+    }
+  }
+}

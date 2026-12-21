@@ -1,0 +1,63 @@
+{
+  "baseline_C": [
+    59.0,
+    59.0,
+    59.0
+  ],
+  "baseline_J0": 177.0,
+  "baseline_J0_over_Jmax": 0.7866666666666666,
+  "baseline_braked": [
+    false,
+    false,
+    false
+  ],
+  "N1_first_slot_admission_pass": true,
+  "N2_S_saves_over_L_and_Idle": true,
+  "N3_decoy_cooldown_breaks_AlwaysS": true,
+  "N3_decoy_slotlock_breaks_DetL": true,
+  "N5_cascade_asymmetry_ratio": 2.0,
+  "N5_right_censoring_rate": 0.0813,
+  "rps_matrix_dJ": {
+    "Jam_01": {
+      "Idle": 30.5,
+      "AlwaysS_L1": 11.0,
+      "DetL_t1_S_t3": 30.5,
+      "Idle_t1_S_t23": 30.5
+    },
+    "Jam_12": {
+      "Idle": 32.0,
+      "AlwaysS_L1": 19.0,
+      "DetL_t1_S_t3": 32.0,
+      "Idle_t1_S_t23": 19.0
+    },
+    "Decoy_CD_23": {
+      "Idle": 29.75,
+      "AlwaysS_L1": 29.75,
+      "DetL_t1_S_t3": 15.0,
+      "Idle_t1_S_t23": 0.0
+    },
+    "Decoy_Lock_12": {
+      "Idle": 32.0,
+      "AlwaysS_L1": 16.25,
+      "DetL_t1_S_t3": 32.0,
+      "Idle_t1_S_t23": 19.0
+    },
+    "JamL2_12": {
+      "Idle": 16.0,
+      "AlwaysS_L1": 16.0,
+      "DetL_t1_S_t3": 16.0,
+      "Idle_t1_S_t23": 16.0
+    }
+  },
+  "support_bounds": {
+    "d_sw_D_proven": 12,
+    "d_sw_A_proven": 2,
+    "max_observed_D": 12,
+    "max_observed_A": 2,
+    "pass": true
+  },
+  "phi_estimates": {
+    "Phi_D": 112.46,
+    "Phi_A": 96.58
+  }
+}

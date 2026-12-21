@@ -1,56 +1,120 @@
-# CBTC Cert-FSP 仿真实验与复现
+# CBTC 云端核验调度策略证书虚拟自博弈（Certified FSP）对比仿真平台
 
-[下载完整工程](https://github.com/dreamboat6715-svg/FSP/archive/refs/heads/main.zip) · [最新实验报告](cert_full_1218/robust_revision/README.md) · [四组结果](cert_full_1218/robust_revision/tables/scales.csv) · [复现与指标定义](cert_full_1218/robust_revision/REPRODUCE.md)
+本仓库提供 **CBTC 移动闭塞三车级联核验调度** 场景下 **策略证书虚拟自博弈（Certified FSP，算法 1）** 的完整开源代码、**E1–E5 全套仿真实验原始结果与高清论文图表**，以及端到端可复现指南。
 
-完整工程位于 `cert_full_1218/`，包括 C++ 仿真器、训练与评估代码、Python 分析程序、实验配置、逐种子结果、历史输入和图表。仓库根目录的两个旧 ZIP 仅供历史归档。直接解压 **整个仓库** 或克隆 main 分支，无需另找上级工程、下载数据集或逐个解压旧包。
+- **完整实验报告**：[docs/fsp_simulation_experiment_report.md](docs/fsp_simulation_experiment_report.md)
+- **对比实验设计方案**：[docs/fsp_comparison_experiment_design.md](docs/fsp_comparison_experiment_design.md)
+- **分步复现说明**：[REPRODUCE.md](REPRODUCE.md)
+- **原始结果与数表**：[results/paper/paper_tables.md](results/paper/paper_tables.md) | [results/paper/](results/paper/)
 
-## Windows 快速开始
+---
 
-准备 64 位 Python 3.12。首次运行需要联网安装 Python 依赖。Windows 用户在解压后的根目录双击 **Reproduce.cmd**，即可从随附原始数据重建 33 张数表和 6 张图并与归档核对。这一步不需要编译器、GPU 或预训练模型。
+## 一、核心模块与特性
 
-要重新训练，请安装支持 C++17 和 OpenMP 的 64 位 GCC，保证在同一个终端能执行 `g++ --version`。原实验使用 MinGW-w64 GCC 14.2.0 和 Windows 11。使用 MSYS2 时可以在 UCRT64 终端执行 `pacman -S --needed mingw-w64-ucrt-x86_64-gcc`，再将安装目录的 `ucrt64\bin` 加入 PATH。
+1. **事件驱动 CBTC 三车级联仿真器（Tier B）**
+   - 纯 Python 完整观测版（[cbtc_fsp/simulator.py](cbtc_fsp/simulator.py)）与 Numba `@njit` 加速版（[cbtc_fsp/fast_sim.py](cbtc_fsp/fast_sim.py)），经 `pytest` 验证随机轨迹逐比特一致；
+   - 严格实现论文式 (1)–(11) 与表 III 七步同刻顺序：首期日志准入裁剪 $\mathcal F_0^D=\{\boldsymbol 0\}$、短/长窗计算与回传时延（$f_S < \Delta < f_L$）、令牌递推、攻击方预算与免费空闲解锁切换约束 $\lambda_n$、可达集移动授权（MA）更新、重放去重、备用链路旁路比 $\beta_n$ 及键控共同随机数（SplitMix64 CRN）。
+2. **精确可解抽象随机博弈与序列形式 LP（Tier A）**
+   - [cbtc_fsp/tier_a.py](cbtc_fsp/tier_a.py) 将 Tier B 动力学标定并冻结为精确有限随机博弈，采用 HiGHS 精确求解序列形式线性规划（强对偶间隙 $1.11\times 10^{-16}$），并提供毫秒级精确反向归纳最佳响应，用于严格验证定理 1 覆盖率与定理 2 收敛性。
+3. **局部支撑界 ORLC 与策略证书 FSP（算法 1）**
+   - [cbtc_fsp/orlc.py](cbtc_fsp/orlc.py)（Tier A/通用接口）与 [cbtc_fsp/fast_orlc.py](cbtc_fsp/fast_orlc.py) / [cbtc_fsp/fast_solvers.py](cbtc_fsp/fast_solvers.py)（Tier B 纯 Numba 加速）；
+   - 实现局部历史树任意时刻置信半径 $\alpha_{z,N}=\frac{36\delta_{k,r}}{\pi^4 z^2 N^2}$、事先可证紧致结构化支撑界 $d_{sw}$（含运行时断言校验）、固定参考对手 $\xi_{-k}$ 无偏监督平均、轮内回合上限 $n_r=n_0 r$ 及跨轮 $\overline v_A^{\min}$ 安全选表。
+4. **全谱对比基线（B0–B6 + B3-Rand）与统一评估协议**
+   - **B0 Passive**（不核验）、**B1 AFS**（报告超龄+短窗）、**B2 PLG**（离线贝叶斯攻击后验贪心）、**B3 IUI / B3-Rand**（读取未量化连续报告年龄与制动裕量的影响–紧迫度加权规则及 Softmax 随机化版）、**B4a Nominal-RL**（固定 S1 专训 RL）、**B4b DR-RL**（6 类脚本混合域随机化 RL）、**B5 Vanilla FSP [5]**（无证书表格 FSP）、**B6 OS-MCCFR**（结果采样蒙特卡洛反事实遗憾最小化）；
+   - 统一 $[W_{\rm lo}, W_{\rm hi}]$ 认证区间评估（独立攻击侧 ORLC 上界 + Bonferroni $\bar J^0_{\rm low}$ + 多源对抗攻击池 CRN 下界）、自评低估偏差 $\Delta_{\rm under}$、配对 Bootstrap 95% CI 与 Holm-Bonferroni 校正。
 
-需要从零训练四组最新实验时，双击 **RunFull.cmd**。也可以在含有 `reproduce.py` 的目录打开 PowerShell，根据任务选择一条命令。
+---
 
-| 任务 | 命令 | 实际执行 |
-| --- | --- | --- |
-| 从归档重建报告数据和图表 | `.\Reproduce.cmd archive` | 复算 4 个规模、32 项配对比较及两个附录，校验数表和图片 |
-| 测试从源码到结果的全过程 | `.\Reproduce.cmd check` | 编译单测、回放 112,000 回合，按正式预算重跑 T4_L3 的种子 9200，逐行对照 5 张原始表，然后做归档复算 |
-| **重新训练最新四组实验** | **`.\Reproduce.cmd full`** | 从空结果目录执行全部 480 次训练、880 次评估，对照四组共 20 张原始表并重建统计和图片 |
-| 原始 Tier A 和 Tier B 基准 | `.\Reproduce.cmd original` | 在独立目录执行原版 run_all.py 的默认预算，包括校准、精确 LP、E3 至 E6 |
-| 历史扩展复核 | `.\Reproduce.cmd legacy` | 编译两个旧版扩展的测试程序，使用其归档数据重建旧分析和图表 |
+## 二、目录结构
 
-`full` 保持四组各 20 个种子、每个训练作业 800 万回合，上界评估每次 120 万回合，每候选 6 万回合。它会重新运行最新 Tier B，历史附录和 Tier A 读取冻结归档。原版整套基准另用 `original`。两个历史扩展如需重训，见[历史运行指南](cert_full_1218/REPRODUCE.md)。不同版本的指标和预算各自独立。
-
-## Python 入口与输出
-
-启动器调用的 Python 命令如下。在安装 Python 3.12 的环境中，`python` 也可替换为 `py -3.12`。
-
-```powershell
-python reproduce.py --setup archive
-python reproduce.py --setup check
-python reproduce.py --setup full
+```text
+cbtc_fsp_exp/
+├── README.md                                  # 项目总览与核心实验结论
+├── REPRODUCE.md                               # 详细分步复现说明（快速重建图表 / 全量重训 E1–E5）
+├── requirements.txt                           # Python 依赖清单
+├── pyproject.toml                             # 项目与 pytest 配置
+├── cbtc_fsp/
+│   ├── config.py                              # 场景参数、检测器表、N1–N5 标定与机制/压力开关
+│   ├── rng.py                                 # SplitMix64 键控共同随机数场 (CRN)
+│   ├── simulator.py                           # 纯 Python 事件驱动 CBTC 仿真器
+│   ├── fast_sim.py                            # Numba @njit 逐比特一致高速仿真内核
+│   ├── observations.py                        # 粗编码 q_D/q_A、SupportTracker、TabularPolicy
+│   ├── tier_a.py                              # Tier A 冻结随机博弈、精确 BR 与 HiGHS 序列形式 LP
+│   ├── orlc.py                                # Python 接口局部置信界 ORLC
+│   ├── certified_fsp.py                       # Tier A/通用证书化 FSP 与消融开关
+│   ├── fast_orlc.py                           # 纯 Numba 前缀树 ORLC、启发式 B0–B3 与 CRN 批评估
+│   ├── fast_solvers.py                        # 纯 Numba 算法 1（含 A1–A4）、B4a/B4b、B5、B6
+│   ├── baselines.py                           # Tier A/Python 基线实现与 6 类脚本攻击
+│   ├── evaluation.py                          # 统一评估协议、配对 Bootstrap 与 Holm 校正
+│   ├── heatmap.py                             # 防御混合策略热力图统计与绘图
+│   ├── paper_experiments.py                   # 多核并行 E1–E5 完整实验调度器（支持断点缓存）
+│   └── experiments.py                         # 基础标定与回归测试辅助入口
+├── scripts/
+│   ├── run_paper_suite.py                     # E1–E5 主实验统一 CLI（支持 --only 与分批种子）
+│   ├── generate_paper_figures.py              # 从 JSON 生成图 1–4 与表 1–2
+│   └── verify_invariants.py                   # 物理不变量与支撑界快速校验脚本
+├── tests/
+│   └── test_suite.py                          # 8 项单元与集成测试（逐比特一致性、LP 强对偶、E1 等）
+├── docs/
+│   ├── fsp_comparison_experiment_design.md    # 对比实验设计方案（C1–C4、N1–N5、E1–E5）
+│   └── fsp_simulation_experiment_report.md    # 完整仿真实验报告
+└── results/
+    └── paper/                                 # 论文归档原始 JSON、Markdown 表与 200 DPI 图表
+        ├── pre_calibration.json               # N1–N5、RPS 收益矩阵与 d_sw 断言结果
+        ├── e1_tier_a.json                     # E1: Tier A 100 种子覆盖率 + 4 种子收敛与低估
+        ├── e2_tier_b_main.json                # E2: Tier B 6 种子主对比（140万训练 + 140万认证）
+        ├── e2_cache/seed_0.json..seed_5.json  # E2 逐种子原始评估快照
+        ├── e3_mechanisms.json                 # E3: 7 组机制消融 + 固定 S1 负对照（鲁棒代价）
+        ├── e4_ablations.json                  # E4: 算法组件 A1–A4 消融 + 同策略证书宽度对比
+        ├── e5_scalability_stress.json         # E5: 时域/粒度边界扫描 + 模型外压力测试
+        ├── paper_tables.md                    # 自动生成的表 1 与表 2
+        └── figures/
+            ├── fig1_e1_convergence_coverage.png
+            ├── fig2_e2_certified_intervals.png
+            ├── fig3_e2_policy_heatmap.png
+            └── fig4_e5_scalability_boundary.png
 ```
 
-`--setup` 在仓库根目录创建或复用 `.venv`，按 [requirements.txt](requirements.txt) 安装固定版本，安装时禁用 pip 缓存。已安装依赖时可离线直接运行 `.\.venv\Scripts\python.exe reproduce.py full`。需要手动配置时可先执行 `python -m venv .venv` 和 `.\.venv\Scripts\python.exe -m pip install --no-cache-dir --timeout 60 --only-binary=:all: -r requirements.txt`。Python 校验使用断言，请勿启用 `-O`。
+---
 
-每次运行都会创建新的 `runs/<模式>-<标识>/` 目录，保留仓库中的参考数据。最新复验的主要输出如下。
+## 三、主要实验结果一览
 
-- `run.json` 记录本次运行模式、核对行数和验收状态。终端出现 `PASS` 表示相应模式完成。
-- `cert_full_1218/robust_revision/tables/` 存放统计表，优先查看 `scales.csv`、`primary.csv` 和 `paired.csv`。
-- `cert_full_1218/robust_revision/figures/` 和 `tier_a/` 存放 PNG 和 PDF。
-- `cert_full_1218/robust_revision/results/<规模>/progress.log` 记录训练和评估进度。完整运行耗时较长，默认使用 14 个线程。可在 PowerShell 设置 `$env:OMP_THREAD_LIMIT="6"` 控制并发，不改变回合预算。
-- `check` 重新生成的单种子原始数据在 `cert_full_1218/robust_revision/one_seed/`，报告仍从四组归档复算。
+### 1. Tier A 精确博弈（E1）：覆盖率、收敛性与自评低估
+- HiGHS 精确纳什均衡值 $V_q^* = 0.90034$（对偶间隙 $1.11\times 10^{-16}$）；
+- **定理 1 联合覆盖率**：$\delta_{\rm tr}=0.05$ 与 $0.20$ 下均为 **0/100（0.00%）** 零违反，非平凡证书 $B_{\rm out}/J_{\max}$ 收紧至 `0.1652`；
+- **自评低估实证**：B5（Vanilla FSP）与 B6（OS-MCCFR）自评曲线持续低于真实最坏损失 $W_q$，而本文证书上界全程安全包络真值。
 
-源码和参考记录按字节校验。请保留 [.gitattributes](.gitattributes) 的换行设置。原始表、汇总表的字段名、行数及顺序须一致。数值比较使用绝对容差 1e−8、相对容差 1e−12。CPU、编译器、数值库和字体差异可能改变训练轨迹或文件编码。程序遇到超限差异会报告表名、行和字段，并保留运行目录。图像按数据与渲染检查验收，跨环境不要求 PNG 压缩字节相同。
+![Figure 1](results/paper/figures/fig1_e1_convergence_coverage.png)
 
-## 目录与证据
+### 2. Tier B 主对比（E2，$T=5, M=2, N_{\max}=1.4\times 10^6$，6 独立种子）
+- 本文算法 1（$[W_{\rm lo}, W_{\rm hi}]=[24.70\pm 1.18,\ 29.96]$ 任务·秒）对 **B0（31.63）、B2（31.61）、B4b DR-RL（30.99）、B5 Vanilla FSP（30.66）** 实现 **100% 认证分离**（Holm $p<10^{-4}$），对 **B4a（30.20）** 实现 **67% 认证分离**（$p<10^{-4}$），并显著优于 **B1（27.05）** 与 **B6 OS-MCCFR（28.90）**；
+- 无证书学习基线存在高达 **$+9.3 \sim +19.8$ 任务·秒** 的自评低估偏差；本文无攻击附加损失仅 **$-0.01$ 任务·秒**，未建表回退率仅 **`2.0%`**，并将最坏攻击下的级联延误传播比由连续状态强规则 B3 的 `2.02` 降至 `0.76`。
 
-| 目录 | 内容 |
-| --- | --- |
-| [src](cert_full_1218/src/) | 仿真环境、Cert-FSP、对照方法、评估器、单元测试和原始实验入口 |
-| [tierA](cert_full_1218/tierA/) 和 [results](cert_full_1218/results/) | 精确求解、校准、训练轨迹、原版结果 |
-| [robust_revision](cert_full_1218/robust_revision/) | 最新固定预算复验、[冻结协议](cert_full_1218/robust_revision/results/protocol.json)、[主对照](cert_full_1218/robust_revision/figures/bounds.png)与[消融](cert_full_1218/robust_revision/figures/ablation.png) |
-| [defense_revision](cert_full_1218/defense_revision/) 和 [single_fsp](cert_full_1218/single_fsp/) | 旧版代码、复核所需的开发和评估数据、历史图表 |
+![Figure 2](results/paper/figures/fig2_e2_certified_intervals.png)
+![Figure 3](results/paper/figures/fig3_e2_policy_heatmap.png)
 
-本项目使用合成模型。最新实验按最坏运营损失估计比较原九种方法，Cert-FSP 在四组中分别排第 5、5、6、4。精确间隙和覆盖率仅在对应的小模型归档上核验。详细口径和局限见[报告](cert_full_1218/robust_revision/README.md)。
+### 3. 适用边界与模型外压力（E5，第 V-F / III-F 节）
+- 清晰标定三段认证区：$T=3,4$ 为**双侧非平凡认证区**（$B_{\rm out}/J_{\max}=0.055\text{–}0.188$，回退率 $0.0\text{–}0.4\%$）；$T=5,6$ 为**攻击侧单边可认证区**；$T=8$ 进入**平凡化失效区**（回退率 $28.3\%$）；
+- 在三项模型外压力（精确连续 $\beta_n$、翻倍外生丢包、双链路并发压制）下均保持平稳，持续优于 B1、B4b 与 B5。
+
+![Figure 4](results/paper/figures/fig4_e5_scalability_boundary.png)
+
+---
+
+## 四、快速开始
+
+```bash
+# 1. 安装依赖（推荐 Python 3.10–3.12）
+python3 -m venv .venv
+source .venv/bin/activate          # Windows PowerShell: .\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+
+# 2. 运行全部 8 项单元测试（验证仿真器逐比特一致、N1–N5、LP 强对偶与 E1 覆盖）
+PYTHONPATH=. pytest -v tests/test_suite.py
+
+# 3. 直接从归档原始 JSON 重建全部 4 张论文图与表 1–2（约 5 秒）
+PYTHONPATH=. python3 scripts/generate_paper_figures.py \
+    --data-dir results/paper --fig-dir results/paper/figures
+```
+
+完整从零重跑 **Pre-cal + E1–E5** 的命令、分批并行参数、预期耗时与校验清单请见 **[REPRODUCE.md](REPRODUCE.md)**。

@@ -1,0 +1,125 @@
+{
+  "Full_Alg1": {
+    "W_lo_mean": 25.113713344210737,
+    "W_lo_std": 1.3248672687913887,
+    "W_hi_mean": 36.69078623517862,
+    "train_B_out_norm_mean": 0.24999999999999978,
+    "train_B_out_tasks_mean": 56.24999999999995,
+    "fallback_rate_mean": 0.03379166666666667,
+    "stored_histories_D_mean": 10349.0
+  },
+  "A1_GlobalBound": {
+    "W_lo_mean": 25.05896032533283,
+    "W_lo_std": 0.16878693800828043,
+    "W_hi_mean": 36.71016346305774,
+    "train_B_out_norm_mean": 0.25,
+    "train_B_out_tasks_mean": 56.25,
+    "fallback_rate_mean": 0.028399999999999998,
+    "stored_histories_D_mean": 10506.0
+  },
+  "A2_DefaultSupport": {
+    "W_lo_mean": 25.05896032533283,
+    "W_lo_std": 0.16878693800828043,
+    "W_hi_mean": 36.71016346305774,
+    "train_B_out_norm_mean": 0.25,
+    "train_B_out_tasks_mean": 56.25,
+    "fallback_rate_mean": 0.028399999999999998,
+    "stored_histories_D_mean": 10506.0
+  },
+  "A3_BiasedAveraging": {
+    "W_lo_mean": 24.652190359727594,
+    "W_lo_std": 0.9251715443357422,
+    "W_hi_mean": 36.61684042626643,
+    "train_B_out_norm_mean": 0.24999999999999978,
+    "train_B_out_tasks_mean": 56.24999999999995,
+    "fallback_rate_mean": 0.019458333333333334,
+    "stored_histories_D_mean": 8438.333333333334
+  },
+  "A4a_LastRound": {
+    "W_lo_mean": 24.90777740441705,
+    "W_lo_std": 1.108190922059504,
+    "W_hi_mean": 36.6412807097911,
+    "train_B_out_norm_mean": 0.24999999999999978,
+    "train_B_out_tasks_mean": 56.24999999999995,
+    "fallback_rate_mean": 0.033041666666666664,
+    "stored_histories_D_mean": 10643.333333333334
+  },
+  "A4b_NoRoundCap": {
+    "W_lo_mean": 27.37962330467754,
+    "W_lo_std": 0.7942804900278992,
+    "W_hi_mean": 38.172067680359696,
+    "train_B_out_norm_mean": 0.21873169353144642,
+    "train_B_out_tasks_mean": 49.21463104457545,
+    "fallback_rate_mean": 0.091225,
+    "stored_histories_D_mean": 3242.0
+  },
+  "OrigRange_0_1": {
+    "W_lo_mean": 25.05896032533283,
+    "W_lo_std": 0.16878693800828043,
+    "W_hi_mean": 36.71016346305774,
+    "train_B_out_norm_mean": 1.0,
+    "train_B_out_tasks_mean": 225.0,
+    "fallback_rate_mean": 0.028399999999999998,
+    "stored_histories_D_mean": 10506.0
+  },
+  "tier_b_certificate_width_comparison": {
+    "Full_Alg1_LocalTight": {
+      "v_hi_A": 0.9263724319177161,
+      "W_hi_tasks": 31.38046324476838,
+      "nodes_A": 14580
+    },
+    "A1_GlobalBound_Sk": {
+      "v_hi_A": 1.0,
+      "W_hi_tasks": 47.946666063282265,
+      "nodes_A": 14850
+    },
+    "A2_DefaultSupport_Dk": {
+      "v_hi_A": 1.0,
+      "W_hi_tasks": 47.946666063282265,
+      "nodes_A": 14850
+    },
+    "OrigRange_0_1": {
+      "v_hi_A": 1.0,
+      "W_hi_tasks": 47.946666063282265,
+      "nodes_A": 14851
+    }
+  },
+  "tier_a_ablation_comparison": {
+    "Full_Alg1": {
+      "B_out_over_Jmax": 0.18825700305398585,
+      "exact_W_q": 0.9223003576869088,
+      "exact_gap": 0.021958802131352928,
+      "rounds": 7
+    },
+    "A1_GlobalBound": {
+      "B_out_over_Jmax": 0.25,
+      "exact_W_q": 0.9241024184784864,
+      "exact_gap": 0.02376086292293056,
+      "rounds": 7
+    },
+    "A2_DefaultSupport": {
+      "B_out_over_Jmax": 0.2234576069042089,
+      "exact_W_q": 0.9270147260816882,
+      "exact_gap": 0.026673170526132384,
+      "rounds": 7
+    },
+    "A3_BiasedAveraging": {
+      "B_out_over_Jmax": 0.18700149425558932,
+      "exact_W_q": 0.9206410677209778,
+      "exact_gap": 0.020299512165421918,
+      "rounds": 7
+    },
+    "A4a_LastRound": {
+      "B_out_over_Jmax": 0.18825700305398585,
+      "exact_W_q": 0.9193463650014555,
+      "exact_gap": 0.019004809445899662,
+      "rounds": 7
+    },
+    "A4b_NoRoundCap": {
+      "B_out_over_Jmax": 0.17556044096315615,
+      "exact_W_q": 0.933613256551312,
+      "exact_gap": 0.03327170099575616,
+      "rounds": 2
+    }
+  }
+}
