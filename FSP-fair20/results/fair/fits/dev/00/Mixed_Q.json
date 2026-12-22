@@ -1,0 +1,22 @@
+{
+ "used": 1400000,
+ "seed": 450000000,
+ "method": "Mixed_Q",
+ "group": "dev",
+ "index": 0,
+ "budget": 1400000,
+ "code": "3247f4904a600ffaa3a5d3a2739215d750433807e1911d84832fade88dc5853d",
+ "sources": [
+  "cbtc_fsp/config.py",
+  "cbtc_fsp/observations.py",
+  "cbtc_fsp/storage20.py",
+  "cbtc_fsp/fast_sim.py",
+  "cbtc_fsp/fast_orlc.py",
+  "cbtc_fsp/fast_solvers.py",
+  "cbtc_fsp/fair_common.py",
+  "cbtc_fsp/fair_spec.py",
+  "scripts/train_fair.py"
+ ],
+ "elapsed": 109.89100000000326,
+ "sha256": "a8744d9fda73eea41ed97c7aa63ed9ac978b6ddc2c3e319fe7d5de40b0c34791"
+}

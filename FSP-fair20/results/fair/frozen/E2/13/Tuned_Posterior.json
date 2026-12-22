@@ -1,0 +1,26 @@
+{
+ "method": "Tuned_Posterior",
+ "base": "Posterior",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "7c7d3bde3a93c6093fcf7719ccdc8f57046eeca422be6c75853632a50d72922c",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "de01bde2c27aadc32239b8e788d2acb57e613121de4be6399ae4ff230ef699ec"
+}

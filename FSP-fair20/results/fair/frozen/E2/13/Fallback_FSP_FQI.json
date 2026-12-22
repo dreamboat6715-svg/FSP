@@ -1,0 +1,28 @@
+{
+ "method": "Fallback_FSP_FQI",
+ "base": "FSP_FQI",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "ab7d0e6bd814bfc7730b480c8f84e9f2c935d41aae821f087911c38161c8355e",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {
+  "fill": false
+ },
+ "sha256": "635b6c373c3b82ab59a4f63613eb55620a0c464b25c38278222ef6bfc9e79871"
+}

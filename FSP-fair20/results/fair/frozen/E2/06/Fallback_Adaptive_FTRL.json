@@ -1,0 +1,28 @@
+{
+ "method": "Fallback_Adaptive_FTRL",
+ "base": "Adaptive_FTRL",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "259d17fcedeff95055ca44137e8419b81949d8c4ae642c3bb1d8a7a50caae9ef",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {
+  "fill": false
+ },
+ "sha256": "9e478c75c03f1eaee7b6e12ef23add1289a2ad056c27d5e15bb8864ba548f2ce"
+}

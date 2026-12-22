@@ -1,0 +1,28 @@
+{
+ "method": "Fallback_OS_MCCFR",
+ "base": "OS_MCCFR",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "652b5fe806c606a199fd5e432e7c42436d08a78e45db6229bdcfdab2d385dd23",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {
+  "fill": false
+ },
+ "sha256": "bdec72bc10f4c05244de2b8018623385e9b96d4051bd466b2a4dba26c60f6a10"
+}

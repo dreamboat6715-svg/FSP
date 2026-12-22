@@ -1,0 +1,30 @@
+# Python & Numba caches
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Large intermediate pickle caches (JSON seed results are kept!)
+results/paper/e2_cache/*.pkl
+
+# Obsolete pre-paper prototype outputs outside results/paper/
+results/e3.json
+results/e4.json
+results/e5.json
+results/e67.json
+results/pilot_calibration.json
+results/tier_a_results.json
+results/tier_b_results.json
+results/figures/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

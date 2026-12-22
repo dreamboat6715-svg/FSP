@@ -1,0 +1,26 @@
+{
+ "method": "Tuned_Nominal_Q",
+ "base": "Nominal_Q",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "17d3c44545d9883d1a316e97a5d3149f126ae6ab8b52a04c8b0c182c25b4d111",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "a4a05056bbdbb58777cc0cdc0c9163a69d02e75d54d900eeec8cb10d0f39c193"
+}

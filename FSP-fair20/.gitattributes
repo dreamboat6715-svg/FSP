@@ -1,0 +1,2 @@
+# The run manifests check raw bytes. No line ending conversions.
+* -text

@@ -1,0 +1,46 @@
+{
+ "rounds": 20,
+ "shared": 700000,
+ "sl_episodes": [
+  350000,
+  350000
+ ],
+ "replay_episodes_per_player": 1050000,
+ "initial_temperature": 0.025,
+ "temperature_decay": "1/sqrt(round)",
+ "deployment": "final_count_average",
+ "mixing": "1/(round+1)",
+ "used": 1400000,
+ "method": "FSP_FQI",
+ "seed": 20000000,
+ "histories": [
+  41622,
+  10464
+ ],
+ "policy_rows": [
+  27520,
+  6453
+ ],
+ "reward_range": [
+  0.75,
+  1.0
+ ],
+ "group": "E2",
+ "index": 1,
+ "budget": 1400000,
+ "code": "0dc33eb47d14226f220c9d44fbc08834edc7eab2e9e22bf9a22ee45a7f157c61",
+ "sources": [
+  "cbtc_fsp/config.py",
+  "cbtc_fsp/observations.py",
+  "cbtc_fsp/storage20.py",
+  "cbtc_fsp/fast_sim.py",
+  "cbtc_fsp/fast_orlc.py",
+  "cbtc_fsp/fast_solvers.py",
+  "cbtc_fsp/fair_common.py",
+  "cbtc_fsp/fair_spec.py",
+  "cbtc_fsp/gamefair.py",
+  "scripts/train_fair.py"
+ ],
+ "elapsed": 51.51600000000326,
+ "sha256": "99149a4bd65c8b3398c67359ad4388a63268c65350b92e3cc3ba3908dfb35c42"
+}

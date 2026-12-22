@@ -1,0 +1,26 @@
+{
+ "method": "Same_Mixed_Q",
+ "base": "Mixed_Q",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "dc01a4abd3705c9f1d5db49dbdfaf206958e342daf66d0b95f069f74a4a543f8",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "0b765ed67d1dd36d4f5cb4eaa480f082984eb320deda10481215dfa7b98220df"
+}

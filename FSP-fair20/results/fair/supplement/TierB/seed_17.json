@@ -1,0 +1,45 @@
+{
+ "seed": 512016949,
+ "train": 600000,
+ "policy_sha256": "af1fecb1b55e309294ef241e1c84648584eecfe9ab66d9aacafd399c47a25f4e",
+ "results": {
+  "Full_Alg1": {
+   "v_hi_A": 0.9847606023559197,
+   "W_hi": 44.49560761264249,
+   "nodes": 15292,
+   "budget": 1200000
+  },
+  "A1_GlobalBound": {
+   "v_hi_A": 1.0,
+   "W_hi": 47.924472082560555,
+   "nodes": 14858,
+   "budget": 1200000
+  },
+  "A2_DefaultSupport": {
+   "v_hi_A": 1.0,
+   "W_hi": 47.924472082560555,
+   "nodes": 14855,
+   "budget": 1200000
+  },
+  "OrigRange_0_1": {
+   "v_hi_A": 1.0,
+   "W_hi": 47.924472082560555,
+   "nodes": 14856,
+   "budget": 1200000
+  },
+  "Wide": {
+   "v_hi_A": 1.0,
+   "W_hi": 47.924472082560555,
+   "nodes": 14857,
+   "budget": 1200000
+  },
+  "NoZero": {
+   "v_hi_A": 0.9940528810633873,
+   "W_hi": 46.5863703218227,
+   "nodes": 15224,
+   "budget": 1200000
+  }
+ },
+ "code": "e5fa1c430bd411916971b02a9cb5b3585af64fbb130ae5c5a8e422517d99f306",
+ "seconds": 252.9529999999795
+}

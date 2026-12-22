@@ -1,0 +1,26 @@
+{
+ "method": "Gate_LastEval",
+ "base": "LastEval",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "c3c89647744a033f6ff10a2670759644cb03b1a86700fbe1fd3d9aee15c130e6",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "90afe29c850cde05cc8a02e049b1cbf623ad9de72c0e5ea2d8514ee676561b47"
+}

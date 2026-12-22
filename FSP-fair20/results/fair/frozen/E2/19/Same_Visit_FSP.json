@@ -1,0 +1,26 @@
+{
+ "method": "Same_Visit_FSP",
+ "base": "Visit_FSP",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "0170d4da2f1074e541880125b0921d0444c9786cd7ea7ae1f60fd27826e5ef05",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "37344c62ce81a1c8ec4548f40e9b9ff12fba0beb9980d7a1bea046cb3628b37e"
+}

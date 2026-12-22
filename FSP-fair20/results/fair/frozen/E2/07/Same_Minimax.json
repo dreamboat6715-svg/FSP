@@ -1,0 +1,26 @@
+{
+ "method": "Same_Minimax",
+ "base": "Minimax",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "e932b7e325b7e538c14b737b9e5c59031d8d8e177b72b066152e9b94a17dee77",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "a47f0d4963325ab6d5f6b36cdb5702b34166626f5ca95ed3dcdbb166523c3c6b"
+}

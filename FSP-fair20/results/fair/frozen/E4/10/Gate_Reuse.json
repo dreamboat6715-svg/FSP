@@ -1,0 +1,26 @@
+{
+ "method": "Gate_Reuse",
+ "base": "Reuse",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "8bb1e6feb8a90d0e3c92dbaac709f06f4486069eb197f120dcdf91aa8def9aa7",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "f6110797bbb81404dabfbb041d2c2ac253ac77c8e0b60ba6038a3444c30ed982"
+}

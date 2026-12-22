@@ -1,0 +1,26 @@
+{
+ "method": "Gate_LastUpdate",
+ "base": "LastUpdate",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "479596319e2111833573d0864bb4b801a2745159ed9c39b68151db4102915e54",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "b695e2a6340345ccfb6cbfd38a3bf7ef45e7a50a349c777473c70c607957464e"
+}

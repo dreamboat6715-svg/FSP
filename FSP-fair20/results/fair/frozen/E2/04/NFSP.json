@@ -1,0 +1,9 @@
+{
+ "method": "NFSP",
+ "base": "NFSP",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "6456e272dd38086cb5dc69566352ecc273f8c4b8b6d1d1bf0228f1a775d77275",
+ "option": null,
+ "flags": {},
+ "sha256": "4d68c1e95e14576e698155f177753c3ccedd421f79ac62be99529c65089bcf84"
+}

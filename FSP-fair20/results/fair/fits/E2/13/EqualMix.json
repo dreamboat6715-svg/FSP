@@ -1,0 +1,21 @@
+{
+ "used": 1400000,
+ "budget": 1400000,
+ "seed": 140000000,
+ "code": "50e32f92a6bca8eac1cc93edfffb3f307d8e35934275b60db59868bcb4b51a07",
+ "sources": [
+  "cbtc_fsp/config.py",
+  "cbtc_fsp/observations.py",
+  "cbtc_fsp/storage20.py",
+  "cbtc_fsp/fast_sim.py",
+  "cbtc_fsp/fast_orlc.py",
+  "cbtc_fsp/fast_solvers.py",
+  "cbtc_fsp/fair_common.py",
+  "cbtc_fsp/fair_spec.py",
+  "cbtc_fsp/mixfair.py",
+  "scripts/train_fair.py"
+ ],
+ "method": "EqualMix",
+ "paired": "Minimax",
+ "sha256": "95c5a58399f72041466c59df87110df329ab35a4e5fb7cf63417e4b6d4353e5c"
+}

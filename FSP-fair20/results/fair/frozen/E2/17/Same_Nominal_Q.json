@@ -1,0 +1,26 @@
+{
+ "method": "Same_Nominal_Q",
+ "base": "Nominal_Q",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "44accb5aae2c21fb8261de6fca6485b811ee2b34463d967f2a41642e1972f920",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "707014d11d0f36f179b6cea9fb7f914b7271d3ad88af2472677f3c1f58929c0e"
+}

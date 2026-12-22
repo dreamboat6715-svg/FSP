@@ -1,3 +1,29 @@
+# CBTC 核验调度实验 · FSP 公平对比与消融
+
+最新的 20 种子实验已完整收录在 [FSP-fair20](FSP-fair20/) 中，含代码、依赖清单、模型、校准配置、逐回合日志、统计检验和图表。使用 **Code → Download ZIP** 下载整个仓库后解压，或直接克隆仓库。普通 Git 即可获取全部实验数据，运行无需 Git LFS 或旧工程。
+
+**Windows 快速开始**　安装 64 位 Python 3.12 并包含 Python Launcher。在解压后的仓库根目录双击 `Reproduce-Fair20.cmd`，即可核对全部存档并重建统计表和图片。第一次运行需要联网安装依赖。双击 `Full-Fair20.cmd` 会从零运行全部 20 个种子，耗时较长。两种模式都使用独立虚拟环境。
+
+| 在仓库根目录运行 | 用途 |
+|---|---|
+| `py -3.12 run_fair20.py verify` | 复算 1,440 份评测记录，校验训练预算和归档哈希，生成结果表和图 |
+| `py -3.12 run_fair20.py sample` | 在空目录训练 E2 和 E4 首个种子的原始 FSP，复用封存的开发参数及公共对手，独立评估原始和调优策略，对照正式记录 |
+| `py -3.12 run_fair20.py full --workers 8` | 新建 `fair20_runs/日期-时间/`，重训所有对比方法和消融变体，运行两轮开发、补充实验、终测、复核与绘图 |
+| `py -3.12 run_fair20.py tests` | 运行 62 项测试 |
+| `py -3.12 run_fair20.py tables` | 从已审核记录直接重建统计结果和图 |
+
+Linux 和 macOS 可将 `py -3.12` 换成 `python3.12`。发布验收平台为 Windows。全量重跑建议预留数小时和数 GB 空间。机器内存较小时可降低 `--workers`，不会改变实验预算。如需恢复中断的全量运行，在根目录执行以下命令，将 `RUN_NAME` 换成已创建的运行目录名。
+
+```powershell
+.\FSP-fair20\.venv\Scripts\python.exe .\fair20_runs\RUN_NAME\reproduce_fair.py --resume --workers 8
+```
+
+**结果入口**　[实验复核](FSP-fair20/results/fair/summary/实验复核.md) · [完整数据与检验](FSP-fair20/results/fair/summary/数据表.md) · [对比图](FSP-fair20/results/fair/summary/tuned.png) · [消融图](FSP-fair20/results/fair/summary/ablation_deployment.png) · [实验协议](FSP-fair20/docs/协议.md) · [手动复现说明](FSP-fair20/README.md)
+
+原有 E1–E5 平台和对应复现方式保留在下方。两套实验的脚本、输入、结果各自独立。
+
+---
+
 # CBTC 云端核验调度策略证书虚拟自博弈（Certified FSP）对比仿真平台
 
 本仓库提供 **CBTC 移动闭塞三车级联核验调度** 场景下 **策略证书虚拟自博弈（Certified FSP，算法 1）** 的完整开源代码、**E1–E5 全套仿真实验原始结果与高清论文图表**，以及端到端可复现指南。

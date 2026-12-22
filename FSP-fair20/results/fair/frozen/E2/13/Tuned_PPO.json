@@ -1,0 +1,26 @@
+{
+ "method": "Tuned_PPO",
+ "base": "PPO",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "b002223dbd0489ad8f36fd7b4533d17dd8c323eaa291f67df07ef6f8c0c2ddcd",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "7d44ae11d8b13ba89280a42e6caa6a32d12290f6efeeda6af0fb9ae02f443749"
+}

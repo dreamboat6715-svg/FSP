@@ -1,0 +1,9 @@
+{
+ "method": "EqualMix",
+ "base": "EqualMix",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "ac74da16b41e25507a92099b8fe65e8a930c9b264c6ea16c0181a3d986e92350",
+ "option": null,
+ "flags": {},
+ "sha256": "ac74da16b41e25507a92099b8fe65e8a930c9b264c6ea16c0181a3d986e92350"
+}

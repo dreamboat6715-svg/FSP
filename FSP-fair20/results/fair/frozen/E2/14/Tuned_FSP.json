@@ -1,0 +1,26 @@
+{
+ "method": "Tuned_FSP",
+ "base": "FSP",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "0439180d6d10a6c7f6da0902bbce91d140fd8226e58bf0f5edafc5a748793b6a",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "e04449e27834e8eea8e9d8b017268a40fe64bd0d3c83c2dbedafa013dde6013b"
+}

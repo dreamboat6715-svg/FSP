@@ -1,0 +1,26 @@
+{
+ "method": "Gate_Wide",
+ "base": "Wide",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "e43e2145706b26a0cfb9403658fe08a506e332d330e8f090cd5f60b5c72252d6",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "b81117eaa72864a20a95d0a4cd5113401babea998245e03b956882527a940993"
+}

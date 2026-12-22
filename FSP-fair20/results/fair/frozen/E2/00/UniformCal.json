@@ -1,0 +1,29 @@
+{
+ "method": "UniformCal",
+ "base": "FSP",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "4feb787e576b044a9df4b1d5ad5de3da01a77029240d999dc0fe76181567eab8",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {
+  "uniform": true,
+  "fill": false
+ },
+ "sha256": "8f70a53d13620bc73390a05f72412a940b5bb27b0c9965c0b18398d114789cfb"
+}

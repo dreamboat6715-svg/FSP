@@ -1,0 +1,59 @@
+{
+ "used": 900000,
+ "rounds": 1,
+ "stop": "budget_exhausted",
+ "config": {
+  "total_budget": 900000,
+  "delta_tr": 0.05,
+  "seed": 260000000,
+  "max_rounds": 24,
+  "n_0": 2500,
+  "eta_0": 0.18,
+  "B_SL": 2000,
+  "reward_range": [
+   0.75,
+   1.0
+  ],
+  "zero_det_radius": true,
+  "full_budget": true,
+  "ablation_A4b_no_round_cap": true
+ },
+ "B": 0.25,
+ "raw_vhi_A": 1.0,
+ "raw_vhi_D": 0.25,
+ "checkpoints": [
+  {
+   "round_idx": 1,
+   "total_episodes": 896000,
+   "v_lo_A": 0.8169639773532662,
+   "v_hi_A": 1.0,
+   "v_lo_D": 0.0,
+   "v_hi_D": 0.25,
+   "v_hi_A_min": 1.0,
+   "v_hi_D_min": 0.25,
+   "B_out_norm": 0.25,
+   "B_out_tasks": 56.25,
+   "nodes_A": 13172,
+   "nodes_D": 38758
+  }
+ ],
+ "seed": 260000000,
+ "method": "NoCap",
+ "group": "E4",
+ "index": 3,
+ "budget": 900000,
+ "code": "3247f4904a600ffaa3a5d3a2739215d750433807e1911d84832fade88dc5853d",
+ "sources": [
+  "cbtc_fsp/config.py",
+  "cbtc_fsp/observations.py",
+  "cbtc_fsp/storage20.py",
+  "cbtc_fsp/fast_sim.py",
+  "cbtc_fsp/fast_orlc.py",
+  "cbtc_fsp/fast_solvers.py",
+  "cbtc_fsp/fair_common.py",
+  "cbtc_fsp/fair_spec.py",
+  "scripts/train_fair.py"
+ ],
+ "elapsed": 34.0,
+ "sha256": "932834d9000d11a2a9a266f5dddc847d611a81f1692c9c3b8b9de936e506ce89"
+}

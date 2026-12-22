@@ -1,0 +1,9 @@
+{
+ "method": "Nominal_Q",
+ "base": "Nominal_Q",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "44d0ea6ad8ec185e0c745040c24bbfffc1e57e3d571979130be0454ec13aef57",
+ "option": null,
+ "flags": {},
+ "sha256": "44d0ea6ad8ec185e0c745040c24bbfffc1e57e3d571979130be0454ec13aef57"
+}

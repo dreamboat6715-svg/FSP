@@ -28,3 +28,7 @@ results/figures/
 Thumbs.db
 .vscode/
 .idea/
+
+# Independent full runs and temporary, fresh model checks
+/fair20_runs/
+/check-fair20-*/

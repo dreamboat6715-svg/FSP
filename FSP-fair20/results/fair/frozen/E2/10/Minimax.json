@@ -1,0 +1,9 @@
+{
+ "method": "Minimax",
+ "base": "Minimax",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "320e149fd71cd69b84c1294195042c90055281c3f3a41424e4f0a20bcdae7bec",
+ "option": null,
+ "flags": {},
+ "sha256": "320e149fd71cd69b84c1294195042c90055281c3f3a41424e4f0a20bcdae7bec"
+}

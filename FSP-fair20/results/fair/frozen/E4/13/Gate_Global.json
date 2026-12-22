@@ -1,0 +1,26 @@
+{
+ "method": "Gate_Global",
+ "base": "Global",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "b2c62f83520b97b686d75f8396213784b47e990b3a3298c4b370e75e8bf1e825",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "1f374823d4af9d149a2fa74325563ccec892c23cb13fcca4b7fefcb6c19d9a6b"
+}

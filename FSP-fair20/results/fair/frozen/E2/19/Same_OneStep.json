@@ -1,0 +1,26 @@
+{
+ "method": "Same_OneStep",
+ "base": "OneStep",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "d46ba3cad654c8369237bc03774cf7e724815ba6b2793748d83ae6628af5b3a9",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "f30f252dbf7fc16107c54f6cb08c2ec87136318923907d3b19132bd8eb5f5621"
+}

@@ -1,0 +1,9 @@
+{
+ "method": "FSP_FQI",
+ "base": "FSP_FQI",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "99149a4bd65c8b3398c67359ad4388a63268c65350b92e3cc3ba3908dfb35c42",
+ "option": null,
+ "flags": {},
+ "sha256": "500e9c729f4554e961d92c772ddc0e4e432a5ccf041b152ffc9237dcfa9ac9ce"
+}

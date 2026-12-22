@@ -1,0 +1,22 @@
+{
+ "used": 1400000,
+ "seed": 450000000,
+ "method": "Visit_FSP",
+ "group": "dev",
+ "index": 0,
+ "budget": 1400000,
+ "code": "3247f4904a600ffaa3a5d3a2739215d750433807e1911d84832fade88dc5853d",
+ "sources": [
+  "cbtc_fsp/config.py",
+  "cbtc_fsp/observations.py",
+  "cbtc_fsp/storage20.py",
+  "cbtc_fsp/fast_sim.py",
+  "cbtc_fsp/fast_orlc.py",
+  "cbtc_fsp/fast_solvers.py",
+  "cbtc_fsp/fair_common.py",
+  "cbtc_fsp/fair_spec.py",
+  "scripts/train_fair.py"
+ ],
+ "elapsed": 59.54700000002049,
+ "sha256": "d80cab1bc41f46e21739e3fe15a76be02ea92960855762aea1abf0431ca11434"
+}

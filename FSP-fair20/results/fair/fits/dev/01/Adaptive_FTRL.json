@@ -1,0 +1,39 @@
+{
+ "eta": 118.32159566199232,
+ "gamma": 5.916079783099616,
+ "deployment": "mean_realization_plan",
+ "updates_per_player": 1400000,
+ "used": 1400000,
+ "method": "Adaptive_FTRL",
+ "seed": 460000000,
+ "histories": [
+  55063,
+  15368
+ ],
+ "policy_rows": [
+  55063,
+  15368
+ ],
+ "reward_range": [
+  0.75,
+  1.0
+ ],
+ "group": "dev",
+ "index": 1,
+ "budget": 1400000,
+ "code": "0dc33eb47d14226f220c9d44fbc08834edc7eab2e9e22bf9a22ee45a7f157c61",
+ "sources": [
+  "cbtc_fsp/config.py",
+  "cbtc_fsp/observations.py",
+  "cbtc_fsp/storage20.py",
+  "cbtc_fsp/fast_sim.py",
+  "cbtc_fsp/fast_orlc.py",
+  "cbtc_fsp/fast_solvers.py",
+  "cbtc_fsp/fair_common.py",
+  "cbtc_fsp/fair_spec.py",
+  "cbtc_fsp/gamefair.py",
+  "scripts/train_fair.py"
+ ],
+ "elapsed": 50.17199999996228,
+ "sha256": "b984751ea49acc61c2d54f8679752811f61c4e6a7a98d26f2ec98643a01c2d57"
+}

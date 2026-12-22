@@ -1,0 +1,26 @@
+{
+ "method": "Same_PPO",
+ "base": "PPO",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "dcbc3fa5f41e057cb041f79cc5f097fcf9a021b82f9a59df21a2e5fb64a9cc28",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "14e5de6e2c62d4f24ebdb830d9f1388c2c7eb6356041d7cb9dd7fb3559c5d60c"
+}

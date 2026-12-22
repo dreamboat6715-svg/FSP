@@ -1,0 +1,9 @@
+{
+ "method": "Adaptive_FTRL",
+ "base": "Adaptive_FTRL",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "259d17fcedeff95055ca44137e8419b81949d8c4ae642c3bb1d8a7a50caae9ef",
+ "option": null,
+ "flags": {},
+ "sha256": "10c1d6c62c15a61189e09ca6b32f7dea1fd855382948a73ba80b7461fed6ddf2"
+}

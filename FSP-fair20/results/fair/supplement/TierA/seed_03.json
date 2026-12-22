@@ -1,0 +1,68 @@
+{
+ "seed": 510002991,
+ "results": {
+  "Full_Alg1": {
+   "B": 0.19419996133125816,
+   "W": 0.930885104055883,
+   "exact_gap": 0.030543548500327145,
+   "exact_two_sided": 0.05226380936370045,
+   "rounds": 7,
+   "budget": 100000,
+   "violated": false,
+   "max_round_excess": -0.03686499491266648
+  },
+  "A1_GlobalBound": {
+   "B": 0.25,
+   "W": 0.924465152433162,
+   "exact_gap": 0.024123596877606124,
+   "exact_two_sided": 0.08783439064164034,
+   "rounds": 7,
+   "budget": 100000,
+   "violated": false,
+   "max_round_excess": -0.04681064572436344
+  },
+  "A2_DefaultSupport": {
+   "B": 0.2234506619647374,
+   "W": 0.9271949036802014,
+   "exact_gap": 0.02685334812464557,
+   "exact_two_sided": 0.04735351331725124,
+   "rounds": 7,
+   "budget": 100000,
+   "violated": false,
+   "max_round_excess": -0.046255758284535986
+  },
+  "A3_BiasedAveraging": {
+   "B": 0.19324227435138974,
+   "W": 0.9200988166778954,
+   "exact_gap": 0.019757261122339553,
+   "exact_two_sided": 0.05092212842624799,
+   "rounds": 7,
+   "budget": 100000,
+   "violated": false,
+   "max_round_excess": -0.03836540304131253
+  },
+  "A4a_LastRound": {
+   "B": 0.25,
+   "W": 0.926003661811085,
+   "exact_gap": 0.025662106255529116,
+   "exact_two_sided": 0.0530622019030591,
+   "rounds": 7,
+   "budget": 100000,
+   "violated": false,
+   "max_round_excess": -0.03686499491266648
+  },
+  "A4b_NoRoundCap": {
+   "B": 0.178020106793509,
+   "W": 0.9298621537809402,
+   "exact_gap": 0.02952059822538433,
+   "exact_two_sided": 0.10079336950401929,
+   "rounds": 1,
+   "budget": 100000,
+   "violated": false,
+   "max_round_excess": -0.01519924682729068
+  }
+ },
+ "nash": 0.9003415555555558,
+ "code": "e5fa1c430bd411916971b02a9cb5b3585af64fbb130ae5c5a8e422517d99f306",
+ "seconds": 83.31300000002375
+}

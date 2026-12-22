@@ -1,0 +1,357 @@
+{
+ "upper": {
+  "L_max": 31.66356,
+  "FPR": 0.0,
+  "DR": 0.38196444444444444,
+  "false_switches": 0.0,
+  "braking_prob": 0.91423,
+  "counts": {
+   "tp": 171884,
+   "fp": 0,
+   "tn": 1200000,
+   "fn": 428116,
+   "jobs": 189196,
+   "invalid": 3767,
+   "covered_positive": 189196,
+   "accepted_tp": 171884,
+   "benign_negative": 1100000,
+   "benign_fp": 0,
+   "decoy_negative": 100000,
+   "decoy_fp": 0,
+   "tail_positive": 100000,
+   "events": 450000,
+   "detected_events": 171884,
+   "eligible_events": 400000,
+   "accepted_events": 171884,
+   "braked_any": 274269,
+   "false_switches": 0,
+   "cooldown_rejections": 0,
+   "episodes": 300000,
+   "loss": 5323737.5
+  }
+ },
+ "IUI": {
+  "L_max": 20.87626,
+  "FPR": 0.0,
+  "DR": 0.5688711111111111,
+  "false_switches": 0.0,
+  "braking_prob": 0.9126566666666667,
+  "counts": {
+   "tp": 255992,
+   "fp": 0,
+   "tn": 1200000,
+   "fn": 344008,
+   "jobs": 292458,
+   "invalid": 5753,
+   "covered_positive": 292458,
+   "accepted_tp": 255992,
+   "benign_negative": 1100000,
+   "benign_fp": 0,
+   "decoy_negative": 100000,
+   "decoy_fp": 0,
+   "tail_positive": 100000,
+   "events": 450000,
+   "detected_events": 255992,
+   "eligible_events": 400000,
+   "accepted_events": 255992,
+   "braked_any": 273797,
+   "false_switches": 0,
+   "cooldown_rejections": 0,
+   "episodes": 300000,
+   "loss": 3712426.25
+  }
+ },
+ "prior": {
+  "L_max": 20.888635,
+  "FPR": 0.004776666666666667,
+  "DR": 0.6682377777777778,
+  "false_switches": 0.018836666666666668,
+  "braking_prob": 0.87659,
+  "counts": {
+   "tp": 346169,
+   "fp": 5732,
+   "tn": 1194268,
+   "fn": 253831,
+   "jobs": 618815,
+   "invalid": 12194,
+   "covered_positive": 426909,
+   "accepted_tp": 294456,
+   "benign_negative": 1100000,
+   "benign_fp": 5732,
+   "decoy_negative": 100000,
+   "decoy_fp": 0,
+   "tail_positive": 100000,
+   "events": 450000,
+   "detected_events": 300707,
+   "eligible_events": 400000,
+   "accepted_events": 294456,
+   "braked_any": 262977,
+   "false_switches": 5651,
+   "cooldown_rejections": 51794,
+   "episodes": 300000,
+   "loss": 3661983.25
+  }
+ },
+ "dev_FSP": [
+  {
+   "L_max": 20.91557,
+   "FPR": 0.0047675,
+   "DR": 0.6664777777777777,
+   "false_switches": 0.01880333333333333,
+   "braking_prob": 0.87671,
+   "counts": {
+    "tp": 345143,
+    "fp": 5721,
+    "tn": 1194279,
+    "fn": 254857,
+    "jobs": 616938,
+    "invalid": 12174,
+    "covered_positive": 425677,
+    "accepted_tp": 293684,
+    "benign_negative": 1100000,
+    "benign_fp": 5721,
+    "decoy_negative": 100000,
+    "decoy_fp": 0,
+    "tail_positive": 100000,
+    "events": 450000,
+    "detected_events": 299915,
+    "eligible_events": 400000,
+    "accepted_events": 293684,
+    "braked_any": 263013,
+    "false_switches": 5641,
+    "cooldown_rejections": 51539,
+    "episodes": 300000,
+    "loss": 3666698.25
+   }
+  },
+  {
+   "L_max": 20.93762,
+   "FPR": 0.004788333333333334,
+   "DR": 0.6651822222222222,
+   "false_switches": 0.01888,
+   "braking_prob": 0.8767533333333334,
+   "counts": {
+    "tp": 344028,
+    "fp": 5746,
+    "tn": 1194254,
+    "fn": 255972,
+    "jobs": 615809,
+    "invalid": 12156,
+    "covered_positive": 424329,
+    "accepted_tp": 293209,
+    "benign_negative": 1100000,
+    "benign_fp": 5746,
+    "decoy_negative": 100000,
+    "decoy_fp": 0,
+    "tail_positive": 100000,
+    "events": 450000,
+    "detected_events": 299332,
+    "eligible_events": 400000,
+    "accepted_events": 293209,
+    "braked_any": 263026,
+    "false_switches": 5664,
+    "cooldown_rejections": 50901,
+    "episodes": 300000,
+    "loss": 3675524.0
+   }
+  },
+  {
+   "L_max": 20.921085,
+   "FPR": 0.004736666666666667,
+   "DR": 0.6651177777777778,
+   "false_switches": 0.018686666666666667,
+   "braking_prob": 0.8767366666666667,
+   "counts": {
+    "tp": 344154,
+    "fp": 5684,
+    "tn": 1194316,
+    "fn": 255846,
+    "jobs": 615194,
+    "invalid": 12129,
+    "covered_positive": 424515,
+    "accepted_tp": 293149,
+    "benign_negative": 1100000,
+    "benign_fp": 5684,
+    "decoy_negative": 100000,
+    "decoy_fp": 0,
+    "tail_positive": 100000,
+    "events": 450000,
+    "detected_events": 299303,
+    "eligible_events": 400000,
+    "accepted_events": 293149,
+    "braked_any": 263021,
+    "false_switches": 5606,
+    "cooldown_rejections": 51083,
+    "episodes": 300000,
+    "loss": 3674198.25
+   }
+  }
+ ],
+ "n": 50000,
+ "seed": 860000000,
+ "first": [
+  [
+   0,
+   354,
+   188,
+   2210,
+   418
+  ],
+  [
+   0,
+   825,
+   415,
+   2256,
+   444
+  ],
+  [
+   0,
+   34538,
+   2394,
+   11450,
+   2057
+  ],
+  [
+   0,
+   45575,
+   3424,
+   11604,
+   2201
+  ]
+ ],
+ "second": [
+  [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   936,
+   170
+  ],
+  [
+   0,
+   0,
+   0,
+   918,
+   188
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   139,
+   93,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1234,
+   240
+  ],
+  [
+   0,
+   222,
+   101,
+   1220,
+   274
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   4764,
+   865
+  ],
+  [
+   0,
+   0,
+   0,
+   4782,
+   1087
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   219,
+   110,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   6576,
+   1245
+  ],
+  [
+   0,
+   359,
+   196,
+   6495,
+   1281
+  ]
+ ],
+ "hits": [
+  0,
+  0,
+  6989,
+  9014,
+  0,
+  7710,
+  8968,
+  0,
+  0,
+  0,
+  35101,
+  46811,
+  0,
+  11171,
+  46120,
+  0
+ ],
+ "lock": "ca675c2a1f6fcf63cc2060c2ab5bd53e1cb7fb469294446af8c34104ad11465d",
+ "code": "d4c97f3a1b426ac00f2cc428a20b78e6ebb0d4ad40d827e9acb0fe503301ec80",
+ "count_source": "24bbff4a50ad45ffeefecd5970c0f760e7e295f562e7023e8d4ff6d96c048d7c"
+}

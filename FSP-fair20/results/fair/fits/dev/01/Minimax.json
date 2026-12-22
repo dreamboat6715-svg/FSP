@@ -1,0 +1,95 @@
+{
+ "used": 1400000,
+ "per_expert": 170000,
+ "per_cell": 5000,
+ "weights": [
+  0.9249601445233352,
+  0.0,
+  0.07503985547666484,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "value": 21.27136965837649,
+ "matrix": [
+  [
+   20.9943,
+   0.75665,
+   22.0369,
+   19.1643,
+   4.25475,
+   15.6425
+  ],
+  [
+   31.6273,
+   0.75695,
+   26.65255,
+   31.61465,
+   5.15965,
+   12.79505
+  ],
+  [
+   24.6866,
+   0.75855,
+   11.83525,
+   20.8461,
+   5.1611,
+   15.2363
+  ],
+  [
+   24.7765,
+   0.7549,
+   27.52925,
+   17.95985,
+   3.74155,
+   15.2363
+  ],
+  [
+   30.95955,
+   0.75025,
+   29.35285,
+   20.0374,
+   3.7336,
+   15.2363
+  ],
+  [
+   30.56825,
+   0.75505,
+   26.5199,
+   29.56345,
+   5.0112,
+   10.9211
+  ],
+  [
+   25.2358,
+   0.75855,
+   20.78225,
+   19.63405,
+   4.59135,
+   15.6425
+  ]
+ ],
+ "realization_equivalent": true,
+ "first_panel_seed": 467200000,
+ "seed": 460000000,
+ "method": "Minimax",
+ "group": "dev",
+ "index": 1,
+ "budget": 1400000,
+ "code": "50e32f92a6bca8eac1cc93edfffb3f307d8e35934275b60db59868bcb4b51a07",
+ "sources": [
+  "cbtc_fsp/config.py",
+  "cbtc_fsp/observations.py",
+  "cbtc_fsp/storage20.py",
+  "cbtc_fsp/fast_sim.py",
+  "cbtc_fsp/fast_orlc.py",
+  "cbtc_fsp/fast_solvers.py",
+  "cbtc_fsp/fair_common.py",
+  "cbtc_fsp/fair_spec.py",
+  "cbtc_fsp/mixfair.py",
+  "scripts/train_fair.py"
+ ],
+ "elapsed": 64.82800000003772,
+ "sha256": "9dcb5079d378ce10b72b5633c2f5dc5b4a562688250d11011cc2b6cd4b6e3219"
+}

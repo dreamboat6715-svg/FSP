@@ -1,0 +1,9 @@
+{
+ "method": "Posterior",
+ "base": "Posterior",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "a32c523301ed70669783bcbd0ee01bc3abb06d3b9a72b526cb3714e4b27842df",
+ "option": null,
+ "flags": {},
+ "sha256": "a32c523301ed70669783bcbd0ee01bc3abb06d3b9a72b526cb3714e4b27842df"
+}

@@ -1,0 +1,26 @@
+{
+ "method": "Tuned_OneStep",
+ "base": "OneStep",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "7a4fe94d0fd059f6ee06f455ff270c0d19db6fee9bbb696aead25bdfdd29473c",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "8955cf195b51d87b5ff83c9bf9d6371a59b31d2fddea94388541fa0f23f89db3"
+}

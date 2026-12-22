@@ -1,0 +1,26 @@
+{
+ "method": "Gate_NoCap",
+ "base": "NoCap",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "932834d9000d11a2a9a266f5dddc847d611a81f1692c9c3b8b9de936e506ce89",
+ "option": {
+  "start": 1.0,
+  "middle": 0.99,
+  "final": 0.98,
+  "bias": 500.0,
+  "late_bias": 500.0,
+  "cool": 0.5,
+  "power": 1.6,
+  "new_long": 1.0,
+  "repeat_long": 1.0,
+  "confirm": false,
+  "late_first": 0.0,
+  "dual": 0.0,
+  "late2": 1,
+  "defer": 0,
+  "retry": 1,
+  "fill": true
+ },
+ "flags": {},
+ "sha256": "6b79a28809a46525da47e96f8c67413be5924d35c3495f0a5ffccac01231a2f5"
+}

@@ -1,0 +1,9 @@
+{
+ "method": "OS_MCCFR",
+ "base": "OS_MCCFR",
+ "version": "2cfc670fe819b71db7ecfbd61a7d03b981a5d38a4353d21311166a8679adeaba",
+ "raw": "652b5fe806c606a199fd5e432e7c42436d08a78e45db6229bdcfdab2d385dd23",
+ "option": null,
+ "flags": {},
+ "sha256": "0005797105b5e89ba60a3e8cd49187dd50ab31cffdbaeffcc98983950faa6699"
+}
